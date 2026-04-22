@@ -275,15 +275,16 @@ a:hover {
 
 
 .visuallyhidden {
-    border: 0;
-    clip: rect(0 0 0 0);
-    height: auto;
-    margin: 0;
-    overflow: hidden;
-    padding: 0;
     position: absolute;
     width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
     white-space: nowrap;
+    border: 0;
 }
 
 @media screen and (max-width: 768px) {
@@ -304,6 +305,25 @@ a:hover {
         display: block;
     }
 }
+/* new Tokens dec 2025 */
+/* Containers */
+.df   { display: flex; }
+.dif  { display: inline-flex; }
+.aic  { align-items: center; }          
+.ais  { align-items: stretch; }
+.jcc  { justify-content: center; }     
+.jcsb { justify-content: space-between; }
+.jcsa { justify-content: space-around; }
+.jce  { justify-content: flex-end; }
+.fldc  { flex-direction: column; }
+.fldr  { flex-direction: row; }
+
+/* Child elements */
+.fl1   { flex: 1; }                      
+.fln   { flex: none; }                   
+.flw { flex-wrap: wrap; }
+.flss { flex-shrink: 0; }
+/* /new Tokens dec 2025 */
 
 /*   (3) SP5 Service classes ------- ------- ------- ------- ------- */
 
