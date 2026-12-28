@@ -20,19 +20,21 @@ Astrum provides a robust foundation for web projects with carefully crafted CSS 
 
 Visit the online demo to see Astrum in action:
 
-- **Live Demo**: [wblabs.github.io/astrum-demo/](https://wblabs.github.io/astrum-demo/)
-- **Demo Repository**: [github.com/wblabs/astrum-demo](https://github.com/wblabs/astrum-demo)
+- **Live Demo**: [wblabs.github.io/astrum/](https://wblabs.github.io/astrum/)
+- **Starter page**: [wblabs.github.io/astrum/start.html](https://wblabs.github.io/astrum/start.html)
+- **Demo sources**: the [`demo/`](https://github.com/wblabs/astrum/tree/main/demo) folder of this repository
 
 ## Getting Started
 
 ### Quick Start
 
-1. Clone the repository:
+1. Download the starter template: [ZIP archive](https://github.com/wblabs/astrum/archive/refs/heads/main.zip), or from the terminal:
    ```bash
-   git clone https://github.com/wblabs/astrum.git
+   npx degit wblabs/astrum my-project
    ```
+   Both contain only the template, without the demo. Open `index.html` and start building.
 
-2. Include the CSS in your HTML:
+2. To add Astrum to an existing page, include the CSS:
    ```html
    <link href="css/normalize/normalize.css" rel="stylesheet">
    <link href="css/astrum.css" rel="stylesheet">
@@ -61,8 +63,24 @@ astrum/
 │   └── sp5rte.svg
 ├── favicon/
 │   └── ...
-└── index.html
+├── demo/            # demo pages, not included in the ZIP
+│   ├── assets/
+│   ├── css/
+│   └── index.html
+└── index.html       # starter template
 ```
+
+### Working on Astrum
+
+Clone the repository and run any static server from its root (SVG sprites do not load from `file://`):
+
+```bash
+git clone https://github.com/wblabs/astrum.git
+cd astrum
+npx serve
+```
+
+The starter template opens at `/`, the demo at `/demo/`. The demo uses the local `css/`, `js/` and `img/`, so framework changes show up there right away. Every push to `main` publishes the site through `.github/workflows/pages.yml`.
 
 ## CSS Structure
 
