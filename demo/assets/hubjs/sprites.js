@@ -56,7 +56,7 @@
     function renderError(container, src, error) {
         var note = document.createElement('p');
         note.className = 'hub-layout-note';
-        note.textContent = 'Не удалось прочитать ' + src + ': ' + error.message;
+        note.textContent = 'Could not read ' + src + ': ' + error.message;
         container.replaceChildren(note);
     }
 
@@ -76,7 +76,7 @@
             .then(function (markup) {
                 var doc = new DOMParser().parseFromString(markup, 'image/svg+xml');
                 if (doc.querySelector('parsererror')) {
-                    throw new Error('ошибка разбора SVG');
+                    throw new Error('SVG parse error');
                 }
                 var symbols = Array.prototype.slice.call(doc.querySelectorAll('symbol[id]'));
                 renderSpriteList(container, src, symbols);

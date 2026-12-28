@@ -163,7 +163,7 @@
     cursor: pointer;
     border-radius: 8px;
     padding: 8px 0.8vw;
-    color: var(--color-text);
+    color: var(--color-link);
     transition: var(--trans);
 }
 
@@ -174,10 +174,12 @@ a.header-center-nav__item {
 
 .header-center-nav__item:hover {
     background: var(--ui-input-bg-disabled);
+    color: var(--color-link-hover);
 }
 
 .header-center-nav__item.is-active {
     background: var(--color-secondary);
+    color: var(--color-link-active);
 }
 
 .header__git {
