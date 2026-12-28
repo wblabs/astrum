@@ -9,7 +9,7 @@
     [AstrumTpl]
     1.5.0
 -->
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta content="width=device-width,initial-scale=1" name="viewport">
@@ -36,9 +36,7 @@
 
     <link href="css/core.css" rel="stylesheet">
 </head>
-<body class="body" style="
-    background: linear-gradient(to bottom, #1c7be2 0%, #0afc4c 100%);
-">
+<body class="body body--notify-demo body--notify-bg-ocean">
 <div class="header-wrapper">
     <header class="header wid">
         <div class="header__left">
@@ -70,23 +68,101 @@
                 </span>
                 </button>
                 <!-- /mobnav icon -->
-                <div style="color:var(--color-text-grey);">Lab:</div>
-                <a href="colors.html">Colors</a>
-                <a href="forms.html">Forms</a>
-                <a href="layout.html">Layout</a>
-                <a href="sp5notify.html">sp5notify</a>
+                <div class="hub-lab-nav">
+                    <a href="sp-lab.html" class="hub-lab-nav__home" title="Lab">
+                        <img src="assets/hub-lab.svg" alt="">
+                        <span class="hub-lab-juice-text">Lab</span>
+                    </a>
+                    <a href="forms.html">Forms</a>
+                    <a href="sp5notify.html" title="sp5 Notify">Notify</a>
+                </div>
 
             </nav>
         </div>
     </header>
 </div>
-<div class="sp5ntf-win-wrapper">
+
+<main class="main">
+    <div class="hub-notify-stand">
+        <div class="hub-notify-stand__stack">
+            <section class="hub-notify-stand__card">
+                <h1>sp5 Notify</h1>
+                <p class="hub-notify-stand__lead">
+                    CSS and SVG only. Click a control to preview the element and its markup.
+                </p>
+
+                <div class="hub-notify-stand__row">
+                    <span class="hub-notify-stand__label">Toast</span>
+                    <div class="hub-notify-stand__actions" role="group" aria-label="Toast modifiers">
+                        <button type="button" class="btn btn--s is-active" data-notify-toast="info">Info</button>
+                        <button type="button" class="btn btn--s" data-notify-toast="warning">Warning</button>
+                        <button type="button" class="btn btn--s" data-notify-toast="red">Red</button>
+                        <button type="button" class="btn btn--s" data-notify-toast="green">Green</button>
+                    </div>
+                </div>
+
+                <div class="hub-notify-stand__row">
+                    <span class="hub-notify-stand__label">Window</span>
+                    <div class="hub-notify-stand__actions" role="group" aria-label="Window types">
+                        <button type="button" class="btn btn--s" data-notify-window="info">Info</button>
+                        <button type="button" class="btn btn--s" data-notify-window="warning">Warning</button>
+                    </div>
+                </div>
+
+                <div class="hub-notify-stand__row">
+                    <span class="hub-notify-stand__label">Sprite</span>
+                    <div class="hub-notify-stand__actions" role="group" aria-label="Sprite icons">
+                        <button type="button" class="btn btn--s" data-notify-icon="check">check</button>
+                        <button type="button" class="btn btn--s" data-notify-icon="x">x</button>
+                        <button type="button" class="btn btn--s" data-notify-icon="info">info</button>
+                        <button type="button" class="btn btn--s" data-notify-icon="warning">warning</button>
+                    </div>
+                </div>
+
+                <div class="hub-notify-stand__row">
+                    <span class="hub-notify-stand__label">Background</span>
+                    <div class="hub-notify-bgbar" role="group" aria-label="Demo background">
+                        <button type="button" class="hub-notify-bgbar__btn is-active" data-notify-bg="ocean" title="Ocean" aria-label="Ocean"></button>
+                        <button type="button" class="hub-notify-bgbar__btn" data-notify-bg="sunset" title="Sunset" aria-label="Sunset"></button>
+                        <button type="button" class="hub-notify-bgbar__btn" data-notify-bg="aurora" title="Aurora" aria-label="Aurora"></button>
+                        <button type="button" class="hub-notify-bgbar__btn" data-notify-bg="night" title="Night" aria-label="Night"></button>
+                        <button type="button" class="hub-notify-bgbar__btn" data-notify-bg="paper" title="Paper" aria-label="Paper"></button>
+                    </div>
+                </div>
+
+                <p class="hub-notify-stand__status" id="notify-stand-status">Choose a toast modifier, window, or sprite id.</p>
+            </section>
+
+            <section class="hub-notify-docs">
+                <p class="hub-notify-docs__kicker">CSS mini library</p>
+                <h2 id="notify-docs-example">Info toast</h2>
+                <p id="notify-docs-note">
+                    Include <code>css/sp5notify.css</code> and <code>img/sp5notify.svg</code>.
+                    The page inserts this markup. Modifier <code>sp5ntf--info</code> marks the toast type.
+                </p>
+                <pre><code id="notify-docs-code">&lt;link href="css/sp5notify.css" rel="stylesheet"&gt;
+
+&lt;div class="sp5ntf sp5ntf--info"&gt;
+  &lt;div class="sp5nft__icon"&gt;
+    &lt;svg&gt;&lt;use href="img/sp5notify.svg#info"&gt;&lt;/use&gt;&lt;/svg&gt;
+  &lt;/div&gt;
+  &lt;div class="sp5ntf-body"&gt;
+    &lt;div class="sp5ntf__title"&gt;Draft saved&lt;/div&gt;
+    &lt;div class="sp5ntf__text"&gt;Changes were stored locally&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+            </section>
+        </div>
+    </div>
+</main>
+
+<div class="sp5ntf-win-wrapper" id="notify-window" hidden>
     <div class="sp5ntf-win">
         <div class="sp5ntf-win__header">
-            <div class="sp5ntf-win__title">
+            <div class="sp5ntf-win__title" id="notify-window-title">
                 window title
             </div>
-            <a href="#" class="sp5ntf-win__close-btn">
+            <a href="#" class="sp5ntf-win__close-btn" id="notify-window-close" title="Close">
                 <svg>
                     <use href="../img/sp5notify.svg#x">
                     </use>
@@ -96,47 +172,28 @@
         <div class="sp5ntf-win__body">
             <div class="sp5ntf-win__img">
                 <svg>
-                    <use href="../img/sp5notify.svg#info">
+                    <use href="../img/sp5notify.svg#info" id="notify-window-icon">
                     </use>
                 </svg>
             </div>
-            <div class="sp5ntf-win__text">
-                 Такой заказ уже есть, но вы можете скорировать его и отредактировать копию.
+            <div class="sp5ntf-win__text" id="notify-window-text">
+                This order already exists. You can copy it and edit the copy.
             </div>
         </div>
         <div class="sp5ntf-win__footer">
-            <a href="#" class="sp5ntf-btn">
+            <a href="#" class="sp5ntf-btn" id="notify-window-ok">
                 <svg>
                     <use href="../img/sp5notify.svg#check">
                     </use>
                 </svg>
-                Сохранить</a>
-            <a href="#" class="sp5ntf-btn">Отменить</a>
-        </div>
-
-    </div>
-</div>
-<div class="sp5ntf sp5ntf--warning">
-    <div class="sp5nft__icon">
-        <svg>
-            <use href="../img/sp5notify.svg#check">
-
-            </use>
-        </svg>
-    </div>
-    <div class="sp5ntf-body">
-        <div class="sp5ntf__title">
-            Добавлено в корзину
-        </div>
-        <div class="sp5ntf__text">
-            ремувер 2к
+                <span id="notify-window-ok-label">Copy</span></a>
+            <a href="#" class="sp5ntf-btn" id="notify-window-cancel"><span id="notify-window-cancel-label">Cancel</span></a>
         </div>
     </div>
 </div>
-
 
 <script src="../js/astrum.js"></script>
-<script src="assets/hubjs/hub.js"></script>
+<script src="assets/hubjs/sp5notify-demo.js"></script>
 
 </body>
 </html>
