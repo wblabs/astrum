@@ -67,9 +67,22 @@ let tab = function() {
         });
     };
 
+    function resolveTab(hash) {
+        if (hashMap[hash]) {
+            return hashMap[hash];
+        }
+        if (hash.indexOf('ui-') === 0) {
+            return 'sp-tab-2';
+        }
+        if (hash.indexOf('forms-') === 0) {
+            return 'sp-tab-5';
+        }
+        return null;
+    }
+
     function openTabFromHash() {
         let hash = (location.hash || '').replace('#', '');
-        let nextTab = hashMap[hash];
+        let nextTab = resolveTab(hash);
         if (!nextTab) {
             return;
         }
@@ -77,6 +90,12 @@ let tab = function() {
             item.classList.toggle('is-active', item.getAttribute('data-sp-tab-name') === nextTab);
         });
         selectTabContent(nextTab);
+        if (hash && !hashMap[hash]) {
+            let target = document.getElementById(hash);
+            if (target) {
+                target.scrollIntoView();
+            }
+        }
     }
 
     openTabFromHash();

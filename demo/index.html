@@ -642,677 +642,348 @@
             <!-- UI -->
             <section class="hub__section sp-tab sp-tab-2">
                 <h1>Basic UI</h1>
+                <p class="hub-lead">
+                    Buttons, button groups, chips, and pagination.
+                    Control sizes are listed on <a href="#sizes">Sizes</a>.
+                    Fields and choice controls are on <a href="#forms">Forms</a>.
+                </p>
+                <nav class="hub-jump" aria-label="UI sections">
+                    <a href="#ui-catalog">Catalog</a>
+                    <a href="#ui-recipes">Recipes</a>
+                    <a href="#ui-examples">Examples</a>
+                </nav>
 
-                <div class="hub-form-demo">
-
-                    <h2>
-                        Button types
-                    </h2>
+                <div class="hub-form-demo" id="ui-catalog">
+                    <h2>Catalog</h2>
                     <div class="grid-hub hub__grid-border">
                         <div>
-                            <p>
-                                Default button <span class="hub__code">
-
-                            .btn</span>
-                            </p>
+                            Default button <span class="hub__code">.btn</span>
                         </div>
                         <div class="hub-example">
-                            <button class="btn">
-                                <svg>
-                                    <use href="../img/sp5sprite.svg#check"></use>
-                                </svg>
-                                Launch!
+                            <button class="btn" type="button">
+                                <svg><use href="../img/sp5sprite.svg#check"></use></svg>
+                                Launch
                             </button>
                         </div>
                         <div>
-                            <p>
-                                Outline button <span class="hub__code">.btn .btn--outline</span>
-                            </p>
+                            Secondary button <span class="hub__code">.btn .btn--sec</span>
                         </div>
                         <div class="hub-example">
-                            <button class="btn btn--outline">
-                                <svg>
-                                    <use href="../img/sp5sprite.svg#check"></use>
-                                </svg>
-                                Launch!
+                            <button class="btn btn--sec" type="button">
+                                <svg><use href="../img/sp5sprite.svg#save"></use></svg>
+                                Save
                             </button>
                         </div>
                         <div>
-                            <p>
-                                Ghost button <span class="hub__code">.btn .btn--ghost</span>
-                            </p>
+                            Outline button <span class="hub__code">.btn .btn--outline</span>
                         </div>
                         <div class="hub-example">
-                            <button class="btn btn--ghost">
-                                <svg>
-                                    <use href="../img/sp5sprite.svg#check"></use>
-                                </svg>
-                                Launch!
+                            <button class="btn btn--outline" type="button">
+                                <svg><use href="../img/sp5sprite.svg#x"></use></svg>
+                                Cancel
                             </button>
                         </div>
                         <div>
-                            <p>
-                                Micro button <span
-                                    class="hub__code">.btn .btn--micro</span>
-                            <div class="clg">for compact secondary controls</div>
-                            </p>
+                            Ghost button <span class="hub__code">.btn .btn--ghost</span>
                         </div>
                         <div class="hub-example">
-                            <button class="btn btn--micro">
-                                <svg>
-                                    <use href="../img/sp5sprite.svg#check"></use>
-                                </svg>
-                                Micro launch!
+                            <button class="btn btn--ghost" type="button">
+                                <svg><use href="../img/sp5sprite.svg#x"></use></svg>
+                                Dismiss
                             </button>
                         </div>
-
                         <div>
-                            <p>
-                                Icon-only UI button <span class="hub__code">.btn .btn--ui</span>
-                            <div class="clg">used without a text label
-                            </div>
-                            </p>
+                            Micro button <span class="hub__code">.btn .btn--micro</span>
+                            <div class="clg">Compact secondary control</div>
                         </div>
                         <div class="hub-example">
-                            <button class="btn btn--ui" title="save">
-                                <svg>
-                                    <use href="../img/sp5sprite.svg#check"></use>
-                                </svg>
+                            <button class="btn btn--micro" type="button">
+                                By price
+                                <svg><use href="../img/sp5sprite.svg#chevron-down"></use></svg>
                             </button>
                         </div>
-
-                    </div>
-                </div>
-
-                <div class="hub-form-demo">
-                    <h3>
-                        Button groups
-                    </h3>
-                    <p>
-                        To line buttons up in a row, wrap them in <span
-                            class="hub__tag">div</span>
-                        <span class="hub__code">.btn-pan</span>
-                    </p>
-                    <div class="grid-hub hub__grid-border">
                         <div>
-                            Buttons in a row with a gap; the row height follows the tallest button
-                            <span class="hub__code">.btn-pan</span>
+                            Icon-only button <span class="hub__code">.btn .btn--ui</span>
+                            <div class="clg">Used without a text label</div>
                         </div>
                         <div class="hub-example">
-                            <div class="btn-pan btn-pan--hub">
-
-                                <button class="btn">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#check"></use>
-                                    </svg>
-                                    Engage
+                            <button class="btn btn--ui" type="button" title="Save">
+                                <svg><use href="../img/sp5sprite.svg#save"></use></svg>
+                            </button>
+                        </div>
+                        <div>
+                            Disabled
+                            <span class="hub__code">.btn:disabled</span>
+                            <span class="hub__code">.btn--disabled</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="btn-pan btn-pan--thin">
+                                <button class="btn" type="button" disabled>Disabled</button>
+                                <a href="#" class="btn btn--disabled">Disabled link</a>
+                            </div>
+                        </div>
+                        <div>
+                            The same class on different elements
+                            <span class="hub__code">a.btn</span>
+                            <span class="hub__code">button.btn</span>
+                            <span class="hub__code">div.btn</span>
+                            <span class="hub__code">span.btn</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="btn-pan btn-pan--thin">
+                                <a href="#" class="btn">
+                                    <svg><use href="../img/sp5sprite.svg#check"></use></svg>
+                                    a.btn
+                                </a>
+                                <button class="btn" type="button">
+                                    <svg><use href="../img/sp5sprite.svg#check"></use></svg>
+                                    button.btn
                                 </button>
-                                <button class="btn btn--outline">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#x"></use>
-                                    </svg>
-                                    Cancel
-                                </button>
-                            </div>
-                        </div>
-                        <div>
-                            For a tight group with no gaps, add
-                            <span class="hub__code">.btn-pan .btn-pan--thin</span>
-                        </div>
-                        <div class="hub-example">
-                            <div class="btn-pan btn-pan--thin btn-pan--hub">
-
-                                <button class="btn">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#check"></use>
-                                    </svg>
-                                    Engage
-                                </button>
-                                <button class="btn btn--outline">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#x"></use>
-                                    </svg>
-                                    Cancel
-                                </button>
-                            </div>
-                        </div>
-                        <div>
-                            Buttons in a centered row
-                            <span class="hub__code">.btn-pan .bnt-pan--center</span>
-                        </div>
-                        <div class="hub-example">
-                            <div class="btn-pan btn-pan--center btn-pan--hub">
-                                <button class="btn">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#check"></use>
-                                    </svg>
-                                    Engage
-                                </button>
-                                <button class="btn btn--outline">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#x"></use>
-                                    </svg>
-                                    Cancel
-                                </button>
-                            </div>
-                        </div>
-                        <div>
-                            Buttons in a right-aligned row
-                            <span class="hub__code">.btn-pan .btn-pan--right</span>
-                        </div>
-                        <div class="hub-example">
-                            <div class="btn-pan btn-pan--right btn-pan--hub">
-                                <button class="btn">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#check"></use>
-                                    </svg>
-                                    Engage
-                                </button>
-                                <button class="btn btn--outline">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#x"></use>
-                                    </svg>
-                                    Cancel
-                                </button>
-
-                            </div>
-                        </div>
-                        <div>
-                            Buttons stacked in a column
-                            <span class="hub__code">btn-pan bnt-pan--col</span>
-                        </div>
-                        <div class="hub-example">
-                            <div class="btn-pan btn-pan--col btn-pan--hub">
-                                <button class="btn">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#check"></use>
-                                    </svg>
-                                    Engage
-                                </button>
-                                <button class="btn btn--outline">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#x"></use>
-                                    </svg>
-                                    Cancel
-                                </button>
-
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <div class="hub-form-demo">
-                    <h3>
-                        Selects
-                    </h3>
-                    <div class="grid-hub hub__grid-border">
-
-
-                        <div>
-                            <p>
-                                Selects
-                                <span class="hub__code">.sf__label</span>
-                                <span class="hub__code">.sf__select</span>
-                            </p>
-                        </div>
-                        <div class="hub-example">
-                            <div class="sf__line">
-                                <label class="sf__label" for="day-select">Select</label>
-                                <select name="day-select" id="day-select" class="sf__select">
-                                    <option value="Friday" selected>Friday</option>
-                                    <option value="Saturday">Saturday</option>
-                                    <option value="Sunday">Sunday</option>
-                                </select>
-                            </div>
-                            <div class="sf__line">
-                                <label for="day-multiselect" class="sf__label">Select multiple</label>
-                                <select name="day" id="day-multiselect" class="sf__select" multiple>
-                                    <option value="Friday" selected>Friday</option>
-                                    <option value="Saturday">Saturday</option>
-                                    <option value="Sunday">Sunday</option>
-                                </select>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="hub-form-demo">
-                    <h3>
-                        Radio
-                    </h3>
-                    <div class="grid-hub hub__grid-border">
-                        <div>
-                            <p>Radio
-                            </p>
-                        </div>
-                        <div class="hub-example">
-                            <fieldset class="sf__fieldset">
-                                <legend class="sf__legend">
-                                    Radio
-                                </legend>
-                                <form action="">
-                                    <div class="sf__line">
-                                        <label class="sf__label">
-                                            <input type="radio" name="day" value="Mercury" checked> Mercury
-                                        </label>
-                                    </div>
-                                    <div class="sf__line">
-                                        <label class="sf__label">
-                                            <input type="radio" name="day" value="Venus"> Venus
-                                        </label>
-                                    </div>
-                                    <div class="sf__line">
-                                        <label class="sf__label">
-                                            <input type="radio" name="day" value="Earth"> Earth
-                                        </label>
-                                    </div>
-                                </form>
-
-                            </fieldset>
-                            <fieldset class="sf__fieldset">
-                                <legend class="sf__legend">
-                                    Disabled Radios
-                                </legend>
-                                <form action="">
-
-                                    <div class="sf__line">
-                                        <label class="sf__label">
-                                            <input type="radio" name="day" value="Disabled engine" disabled> Disabled
-                                            engine
-                                        </label>
-                                    </div>
-                                    <div class="sf__line">
-                                        <label class="sf__label">
-                                            <input type="radio" name="day" value="Disabled checked engine" checked
-                                                   disabled> Disabled checked engine
-                                        </label>
-                                    </div>
-                                </form>
-
-                            </fieldset>
-
-
-                        </div>
-                        <div>
-                            <p>
-                                Tabs <span class="hub__code">sp-radio-group</span>
-                            </p>
-                        </div>
-                        <div class="hub-example">
-                            <div class="sp-radio-group">
-                                <label class="sp-radio-group__item">
-                                    <input type="radio" name="sp5-radio" class="sp-radio-group-item__radio" checked>
-                                    <span class="sp-radio-group-item__text">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#home"></use>
-                                    </svg>
-                                    Alien
-                                    </span>
-                                </label>
-                                <label class="sp-radio-group__item">
-                                    <input type="radio" name="sp5-radio" class="sp-radio-group-item__radio">
-                                    <span class="sp-radio-group-item__text">Terminator</span>
-                                </label>
-                                <label class="sp-radio-group__item">
-                                    <input type="radio" name="sp5-radio" class="sp-radio-group-item__radio">
-                                    <span class="sp-radio-group-item__text">Android</span>
-                                </label>
-                                <label class="sp-radio-group__item">
-                                    <input type="radio" name="sp5-radio" class="sp-radio-group-item__radio">
-                                    <span class="sp-radio-group-item__text">Thing</span>
-                                </label>
-                                <label class="sp-radio-group__item">
-                                    <input type="radio" name="sp5-radio" class="sp-radio-group-item__radio" disabled>
-                                    <span class="sp-radio-group-item__text">Prometheus</span>
-                                </label>
-                            </div>
-                            <div class="sp-tab-sections-group">
-                                <section class="sp-tab-section sp-tab-section--active">
-                                    <h5>Alien</h5>
-                                    <p>
-                                        The "Alien" movie universe, originating from Ridley Scott's 1979 sci-fi horror
-                                        film, unveils a
-                                        dystopian cosmos filled with existential dread. Central to the series is the
-                                        terrifying
-                                        Xenomorph, a nightmarish, biomechanical extraterrestrial species. The franchise
-                                        blends elements
-                                        of horror, science fiction, and action, and expands to various media forms like
-                                        comics, novels,
-                                        and video games. Its profound influence has shaped sci-fi cinema and popular
-                                        culture, instilling
-                                        a haunting vision of deep space's terrors.
-                                    </p>
-                                </section>
-
-                                <section class="sp-tab-section">
-                                    <h5>Terminator</h5>
-                                    <p>
-                                        The "Terminator" franchise, initiated by James Cameron's groundbreaking 1984
-                                        film, narrates a
-                                        dystopian tale of humanity's fight against self-aware machines, led by Skynet.
-                                        The movies
-                                        prominently feature time travel, and the relentless Terminator - an iconic,
-                                        deadly cybernetic
-                                        organism. The saga, rife with action, suspense, and rich thematic elements of
-                                        fate versus free
-                                        will, has expanded into TV series, comics, and video games. The Terminator's
-                                        influence resonates
-                                        deeply in popular culture, shaping the course of sci-fi and action cinema.
-                                    </p>
-                                </section>
-
-                                <section class="sp-tab-section">
-                                    <h5>Android</h5>
-                                    <p>
-                                        Androids are artificial beings designed to resemble humans, not only in physical
-                                        appearance but
-                                        also in behavior and cognition. They are a common feature in science fiction and
-                                        speculative
-                                        literature, serving as a lens to explore themes of identity, consciousness, and
-                                        what it means to
-                                        be human. In technology, Android refers to the open-source mobile operating
-                                        system developed by
-                                        Google. Used by many smartphone manufacturers worldwide, it's known for its
-                                        flexibility,
-                                        customization, and extensive app ecosystem.
-                                    </p>
-                                </section>
-
-
-                                <section class="sp-tab-section">
-                                    <h5>Thing</h5>
-                                    <p>
-                                        "The Thing," a cult classic directed by John Carpenter in 1982, is an
-                                        atmospheric sci-fi horror
-                                        film set in the isolated expanses of Antarctica. The narrative revolves around a
-                                        shape-shifting,
-                                        parasitic alien lifeform that infiltrates a research base, creating an
-                                        environment of paranoia
-                                        and mistrust among the crew. Known for its high-tension storytelling and
-                                        grotesquely imaginative
-                                        practical effects, "The Thing" offers a chilling exploration of identity, fear,
-                                        and human
-                                        nature. Its influence can be felt widely in sci-fi horror cinema and pop
-                                        culture.
-                                    </p>
-                                </section>
-                            </div>
-                            <script>
-                                //tabs toogle function click on sp-radio-group-item__radio activates sp-tab-section with same index
-                                document.querySelectorAll('.sp-radio-group-item__radio').forEach(function (item, i) {
-                                    item.addEventListener('click', function () {
-                                        document.querySelectorAll('.sp-tab-section').forEach(function (item, j) {
-                                            if (j === i) {
-                                                item.classList.add('sp-tab-section--active');
-                                            } else {
-                                                item.classList.remove('sp-tab-section--active');
-                                            }
-                                        });
-                                    });
-                                });
-                            </script>
-                        </div>
-                        <div>
-                            <p>
-                                SP Radio toggle
-                            </p>
-                        </div>
-                        <div class="hub-example">
-
-                            <div class="sp-radio-toggle">
-                                <label class="sp-radio-toggle__label">
-                                    <input type="radio" name="radio" checked="">
-                                    <span class="sp-radio-toggle__text">Venus</span>
-                                </label>
-                                <label class="sp-radio-toggle__label">
-                                    <input type="radio" name="radio">
-                                    <span class="sp-radio-toggle__text">Earth</span>
-                                </label>
-
-                                <label class="sp-radio-toggle__label">
-                                    <input type="radio" name="radio">
-                                    <span class="sp-radio-toggle__text">Mars</span>
-                                </label>
-                            </div>
-
-                        </div>
-                        <div>
-                            SP radio box
-                        </div>
-                        <div class="hub-example">
-
-                            <div class="sp-radio-box-wrapper">
-                                <label class="sp-radio-box__label">
-                                    <input class="sp-radio-box__input" type="radio" name="stuff">
-                                    <div class="sp-radio-box-card">
-                                        <div class="sp-radio-box-card__example">
-                                            <img src="assets/hub-cactus.svg" alt="">
-                                        </div>
-                                        <div class="sp-radio-box__text">Mystrious Plant</div>
-                                    </div>
-                                </label>
-                                <label>
-                                    <input checked class="sp-radio-box__input" type="radio" name="stuff">
-                                    <div class="sp-radio-box-card">
-                                        <div class="sp-radio-box-card__example">
-                                            <img src="assets/hub-box.svg" alt="">
-                                        </div>
-                                        <div class="sp-radio-box__text">Box</div>
-                                    </div>
-                                </label>
-                                <label>
-                                    <input class="sp-radio-box__input" type="radio" name="stuff">
-                                    <div class="sp-radio-box-card">
-                                        <div class="sp-radio-box-card__example">
-                                            <img src="assets/hub-clock.svg" alt="">
-                                        </div>
-                                        <div class="sp-radio-box__text">Apple watch</div>
-                                    </div>
-                                </label>
-                                <label>
-                                    <input class="sp-radio-box__input" type="radio" name="stuff">
-                                    <div class="sp-radio-box-card">
-                                        <div class="sp-radio-box-card__example" style="background-color:#0aaeb3;">
-
-                                        </div>
-                                        <div class="sp-radio-box__text">Green</div>
-                                    </div>
-                                </label>
-
-                                <label>
-                                    <input class="sp-radio-box__input" type="radio" name="stuff">
-                                    <div class="sp-radio-box-card">
-                                        <div class="sp-radio-box-card__example" style="background-color:#ce0a4f;">
-
-                                        </div>
-                                        <div class="sp-radio-box__text">Red</div>
-                                    </div>
-                                </label>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="hub-form-demo">
-                    <h3>
-                        Checkbox
-                    </h3>
-                    <div class="grid-hub hub__grid-border">
-
-                        <div>
-                            <p>
-                                Checkbox
-                            </p>
-                        </div>
-                        <div class="hub-example">
-                            <fieldset class="sf__fieldset">
-                                <legend class="sf__legend">
-                                    Checkbox
-                                </legend>
-                                <div class="sf__line">
-                                    <label class="sf__label">
-                                        <input type="checkbox" name="day" value="Friday" class="sf__checkbox"
-                                               checked>
-                                        Friday
-                                    </label>
+                                <div class="btn">
+                                    <svg><use href="../img/sp5sprite.svg#check"></use></svg>
+                                    div.btn
                                 </div>
-                                <div class="sf__line">
-                                    <label class="sf__label">
-                                        <input type="checkbox" name="day" value="Saturday" class="sf__checkbox">
-                                        Saturday
-                                    </label>
-                                </div>
-                            </fieldset>
-
-                            <fieldset class="sf__fieldset">
-                                <legend class="sf__legend">
-                                    Checkbox disabled
-                                </legend>
-                                <div class="sf__line">
-                                    <label class="sf__label">
-                                        <input type="checkbox" name="day" value="Sunday" class="sf__checkbox"
-                                               disabled>
-                                        Sunday
-                                    </label>
-                                </div>
-                                <div class="sf__line">
-                                    <label class="sf__label">
-                                        <input type="checkbox" name="day" value="Sunday" class="sf__checkbox"
-                                               checked
-                                               disabled> Monday
-                                    </label>
-                                </div>
-                            </fieldset>
-
+                                <span class="btn">
+                                    <svg><use href="../img/sp5sprite.svg#check"></use></svg>
+                                    span.btn
+                                </span>
+                            </div>
                         </div>
                         <div>
-                            Switch <span class="hub__code">sp-switch</span> based on checkbox
+                            Chip <span class="hub__code">.sp-chip</span>
+                            <span class="hub__code">.sp-chip--disabled</span>
                         </div>
                         <div class="hub-example">
-
-                            <fieldset class="sf__fieldset">
-                                <legend class="sf__legend">
-                                    Switches
-                                </legend>
-                                <div class="sf__line">
-                                    <label class="sf__label">
-                                        <input type="checkbox" class="sp-switch">
-                                        Party mode
-                                    </label>
+                            <div class="sp-chips-pan">
+                                <div class="sp-chip">
+                                    Enabled
+                                    <svg><use href="../img/sp5sprite.svg#x"></use></svg>
                                 </div>
-                                <div class="sf__line">
-                                    <label class="sf__label">
-                                        <input type="checkbox" class="sp-switch" checked>
-                                        Party mode
-                                    </label>
+                                <div class="sp-chip">
+                                    Enabled 2
+                                    <svg><use href="../img/sp5sprite.svg#x"></use></svg>
                                 </div>
-                                <div class="sf__line">
-                                    <label class="sf__label">
-                                        <input type="checkbox" class="sp-switch" disabled>
-                                        Party mode
-                                    </label>
+                                <div class="sp-chip sp-chip--disabled">
+                                    Disabled
+                                    <svg><use href="../img/sp5sprite.svg#x"></use></svg>
                                 </div>
-                                <div class="sf__line">
-                                    <label class="sf__label">
-                                        <input type="checkbox" class="sp-switch" checked disabled>
-                                        Party mode
-                                    </label>
-                                </div>
-                            </fieldset>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="hub-form-demo">
-                    <h3>
-                        Custom controls
-                    </h3>
-                    <div class="grid-hub hub__grid-border">
-                        <div>
-                            sp-chip
-                        </div>
-                        <div class="hub-example">
-                            <fieldset class="sf__fieldset">
-                                <legend class="sf__legend">
-                                    SP Chip
-                                </legend>
-                                <div class="sp-chips-pan">
-                                    <div class="sp-chip">
-                                        Enabled
-                                        <svg>
-                                            <use href="../img/sp5sprite.svg#x"></use>
-                                        </svg>
-                                    </div>
-                                    <div class="sp-chip">
-                                        Enabled 2
-                                        <svg>
-                                            <use href="../img/sp5sprite.svg#x"></use>
-                                        </svg>
-                                    </div>
-                                    <div class="sp-chip sp-chip--disabled">
-                                        Disabled
-                                        <svg>
-                                            <use href="../img/sp5sprite.svg#x"></use>
-                                        </svg>
-                                    </div>
-                                </div>
-                            </fieldset>
+                            </div>
                         </div>
                         <div>
-                            sp toggle
-                        </div>
-                        <div class="hub-example">
-                            <fieldset class="sf__fieldset">
-                                <legend class="sf__legend">
-                                    SP Toggle
-                                </legend>
-                                <div class="sp-toggle">
-                                    <div class="sp-toggle__item sp-toggle__item--active">
-                                        Men
-                                    </div>
-                                    <div class="sp-toggle__item ">
-                                        Women
-                                    </div>
-                                </div>
-                            </fieldset>
-                        </div>
-                        <div>
-                            sp pagination
+                            Pagination <span class="hub__code">.pagination</span>
                         </div>
                         <div class="hub-example">
                             <nav class="pagination-nav" aria-label="pagination">
                                 <ul class="pagination">
                                     <li>
-                                        <a href="">
-                                            <svg aria-hidden="true">
-                                                <use href="../img/sp5sprite.svg#chevron-left"></use>
-                                            </svg>
+                                        <a href="#ui-catalog">
+                                            <svg aria-hidden="true"><use href="../img/sp5sprite.svg#chevron-left"></use></svg>
                                             <span class="visuallyhidden">previous set of pages</span>
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="" aria-current="page"><span class="visuallyhidden">page </span>1</a>
+                                        <a href="#ui-catalog" aria-current="page"><span class="visuallyhidden">page </span>1</a>
                                     </li>
                                     <li>
-                                        <a href="">
-                                            <span class="visuallyhidden">page </span>2</a>
+                                        <a href="#ui-catalog"><span class="visuallyhidden">page </span>2</a>
                                     </li>
                                     <li>
-                                        <a href=""><span class="visuallyhidden">page </span>3</a>
+                                        <a href="#ui-catalog"><span class="visuallyhidden">page </span>3</a>
                                     </li>
                                     <li>
-                                        <a href=""><span class="visuallyhidden">page </span>4</a>
+                                        <a href="#ui-catalog"><span class="visuallyhidden">page </span>4</a>
                                     </li>
                                     <li>
-                                        <a href="">
+                                        <a href="#ui-catalog">
                                             <span class="visuallyhidden">next set of pages</span>
-                                            <svg aria-hidden="true">
-                                                <use href="../img/sp5sprite.svg#chevron-right"></use>
-                                            </svg>
+                                            <svg aria-hidden="true"><use href="../img/sp5sprite.svg#chevron-right"></use></svg>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hub-form-demo" id="ui-recipes">
+                    <h2>Recipes</h2>
+                    <p class="hub-lead">
+                        Wrap a row of buttons in <span class="hub__code">.btn-pan</span>.
+                    </p>
+                    <div class="grid-hub hub__grid-border">
+                        <div>
+                            Row with a gap
+                            <span class="hub__code">.btn-pan</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="btn-pan btn-pan--hub">
+                                <button class="btn" type="button">Engage</button>
+                                <button class="btn btn--outline" type="button">Cancel</button>
+                            </div>
+                        </div>
+                        <div>
+                            Tight group
+                            <span class="hub__code">.btn-pan .btn-pan--thin</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="btn-pan btn-pan--thin btn-pan--hub">
+                                <button class="btn" type="button">Engage</button>
+                                <button class="btn btn--outline" type="button">Cancel</button>
+                            </div>
+                        </div>
+                        <div>
+                            Centered row
+                            <span class="hub__code">.btn-pan .btn-pan--center</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="btn-pan btn-pan--center btn-pan--hub">
+                                <button class="btn" type="button">Engage</button>
+                                <button class="btn btn--outline" type="button">Cancel</button>
+                            </div>
+                        </div>
+                        <div>
+                            Right-aligned row
+                            <span class="hub__code">.btn-pan .btn-pan--right</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="btn-pan btn-pan--right btn-pan--hub">
+                                <button class="btn" type="button">Engage</button>
+                                <button class="btn btn--outline" type="button">Cancel</button>
+                            </div>
+                        </div>
+                        <div>
+                            Stacked column
+                            <span class="hub__code">.btn-pan .btn-pan--col</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="btn-pan btn-pan--col btn-pan--hub">
+                                <button class="btn" type="button">Engage</button>
+                                <button class="btn btn--outline" type="button">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hub-form-demo" id="ui-examples">
+                    <h2>Examples</h2>
+                    <div class="hub-sample-grid">
+                        <div class="hub-sample hub-sample--wide">
+                            <h3>Table toolbar</h3>
+                            <div class="hub-toolbar">
+                                <input type="search" class="sf__input" placeholder="Search orders" aria-label="Search orders">
+                                <button class="btn btn--micro" type="button">
+                                    By price
+                                    <svg><use href="../img/sp5sprite.svg#chevron-down"></use></svg>
+                                </button>
+                                <div class="sp-radio-toggle">
+                                    <label class="sp-radio-toggle__label">
+                                        <input type="radio" name="ui-view-toggle" checked>
+                                        <span class="sp-radio-toggle__text">List</span>
+                                    </label>
+                                    <label class="sp-radio-toggle__label">
+                                        <input type="radio" name="ui-view-toggle">
+                                        <span class="sp-radio-toggle__text">Grid</span>
+                                    </label>
+                                </div>
+                                <button class="btn btn--ui" type="button" title="Refresh">
+                                    <svg><use href="../img/sp5sprite.svg#refresh-cw"></use></svg>
+                                </button>
+                                <button class="btn" type="button">
+                                    <svg><use href="../img/sp5sprite.svg#plus"></use></svg>
+                                    New order
+                                </button>
+                            </div>
+                        </div>
+                        <div class="hub-sample">
+                            <h3>Dialog footer</h3>
+                            <div class="hub-dialog-card">
+                                <p>Save changes to this record?</p>
+                                <div class="btn-pan btn-pan--right btn-pan--thin">
+                                    <button class="btn btn--ghost" type="button">Cancel</button>
+                                    <button class="btn" type="button">Save</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hub-sample">
+                            <h3>Active filters</h3>
+                            <div class="sp-chips-pan">
+                                <div class="sp-chip">
+                                    In stock
+                                    <svg><use href="../img/sp5sprite.svg#x"></use></svg>
+                                </div>
+                                <div class="sp-chip">
+                                    Under $40
+                                    <svg><use href="../img/sp5sprite.svg#x"></use></svg>
+                                </div>
+                                <div class="sp-chip sp-chip--disabled">
+                                    Archived
+                                    <svg><use href="../img/sp5sprite.svg#x"></use></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hub-sample hub-sample--wide">
+                            <h3>Radio group as tabs</h3>
+                            <p class="hub-lead">
+                                <span class="hub__code">.sp-radio-group</span>
+                                can switch panels. The full choice catalog is on
+                                <a href="#forms">Forms</a>.
+                            </p>
+                            <div class="sp-radio-group" id="ui-radio-tabs">
+                                <label class="sp-radio-group__item">
+                                    <input type="radio" name="ui-tab-radio" class="sp-radio-group-item__radio" checked>
+                                    <span class="sp-radio-group-item__text">
+                                        <svg><use href="../img/sp5sprite.svg#info"></use></svg>
+                                        Overview
+                                    </span>
+                                </label>
+                                <label class="sp-radio-group__item">
+                                    <input type="radio" name="ui-tab-radio" class="sp-radio-group-item__radio">
+                                    <span class="sp-radio-group-item__text">Specs</span>
+                                </label>
+                                <label class="sp-radio-group__item">
+                                    <input type="radio" name="ui-tab-radio" class="sp-radio-group-item__radio">
+                                    <span class="sp-radio-group-item__text">Files</span>
+                                </label>
+                                <label class="sp-radio-group__item">
+                                    <input type="radio" name="ui-tab-radio" class="sp-radio-group-item__radio" disabled>
+                                    <span class="sp-radio-group-item__text">Archive</span>
+                                </label>
+                            </div>
+                            <div class="sp-tab-sections-group" id="ui-radio-panels">
+                                <section class="sp-tab-section sp-tab-section--active">
+                                    <p>Short summary of the current record.</p>
+                                </section>
+                                <section class="sp-tab-section">
+                                    <p>Size, material, and shipping weight.</p>
+                                </section>
+                                <section class="sp-tab-section">
+                                    <p>Manual PDF and a photo archive.</p>
+                                </section>
+                            </div>
+                        </div>
+                        <div class="hub-sample hub-sample--wide">
+                            <h3>List pagination</h3>
+                            <nav class="pagination-nav" aria-label="Example pagination">
+                                <ul class="pagination">
+                                    <li>
+                                        <a href="#ui-examples">
+                                            <svg aria-hidden="true"><use href="../img/sp5sprite.svg#chevron-left"></use></svg>
+                                            <span class="visuallyhidden">previous set of pages</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#ui-examples" aria-current="page"><span class="visuallyhidden">page </span>1</a>
+                                    </li>
+                                    <li>
+                                        <a href="#ui-examples"><span class="visuallyhidden">page </span>2</a>
+                                    </li>
+                                    <li>
+                                        <a href="#ui-examples"><span class="visuallyhidden">page </span>3</a>
+                                    </li>
+                                    <li>
+                                        <a href="#ui-examples">
+                                            <span class="visuallyhidden">next set of pages</span>
+                                            <svg aria-hidden="true"><use href="../img/sp5sprite.svg#chevron-right"></use></svg>
                                         </a>
                                     </li>
                                 </ul>
@@ -1323,462 +994,592 @@
             </section>
             <!-- /UI -->
 
+
+
             <!-- forms -->
             <section class="hub__section sp-tab sp-tab-5">
                 <h1>Space Forms (.SF)</h1>
-                <div class="hub-form-demo">
+                <p class="hub-lead">
+                    Every control that collects a value, then recipes and complete form examples.
+                    Width and height variants are on <a href="#sizes">Sizes</a>.
+                    Buttons and button groups are on <a href="#ui">UI</a>.
+                </p>
+                <nav class="hub-jump" aria-label="Forms sections">
+                    <a href="#forms-catalog">Catalog</a>
+                    <a href="#forms-recipes">Recipes</a>
+                    <a href="#forms-examples">Examples</a>
+                </nav>
+
+                <div class="hub-form-demo" id="forms-catalog">
+                    <h2>Catalog</h2>
+                    <p class="hub-lead">Default height is <span class="hub__code">--ui-size: 36px</span>.</p>
                     <div class="grid-hub hub__grid-border">
                         <div>
-                            Standart inputs
-                        </div>
-                        <div class="hub-example">
-                            <form action="/" method="post" class="sf__form">
-                                <fieldset class="sf__fieldset">
-                                    <legend class="sf__legend">
-                                        Standart inputs
-                                    </legend>
-                                    <div class="sf__line">
-                                        <label for="username" class="sf__label">text</label>
-                                        <input type="text" name="username" placeholder="Your name" class="sf__input"
-                                               id="username">
-                                    </div>
-                                    <div class="sf__line">
-                                        <label for="email-address" class="sf__label">email</label>
-                                        <input type="email" name="email-address" placeholder="Email address" class="sf__input"
-                                               id="email-address">
-                                    </div>
-                                    <div class="sf__line">
-                                        <label for="phone-number" class="sf__label">tel</label>
-                                        <input type="tel" name="phone-number" placeholder="Phone number"
-                                               class="sf__input"
-                                               id="phone-number">
-                                    </div>
-                                    <div class="sf__line">
-                                        <label for="password" class="sf__label">password</label>
-                                        <input type="password" name="password" class="sf__input" placeholder="Password"
-                                               id="password">
-                                    </div>
-                                    <div class="sf__line">
-                                        <label for="comment" class="sf__label">comment</label>
-                                        <textarea name="comment" placeholder="Your comment" class="sf__textarea"
-                                                  id="comment">Add your comment here</textarea>
-                                    </div>
-                                </fieldset>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-                <div class="hub-form-demo">
-                    <h3>
-                        Inputs
-                    </h3><span class="hub__code">--ui-size: 36px;</span>
-                    <div class="grid-hub hub__grid-border">
-                        <div>
-
-                            <p>
-                                <span class="hub__code">.sf__label</span>
-                                <span class="hub__code">.sf__input</span>
-                            </p>
-                        </div>
-                        <div class="hub-example">
-                            <div class="sf__line">
-                                <label for="username" class="sf__label">Text</label>
-                                <input type="text" name="username" placeholder="Your name" class="sf__input">
-                            </div>
-                            <div class="sf__line">
-                                <label for="username" class="sf__label">Text (Error)</label>
-                                <input type="text" name="username" placeholder="Your name"
-                                       class="sf__input sf__input--error">
-                            </div>
-                            <div class="sf__line">
-                                <label for="email-address" class="sf__label">Email</label>
-                                <input type="email" name="email-address" placeholder="Email address" class="sf__input">
-                            </div>
-                            <div class="sf__line">
-                                <label for="phone-number" class="sf__label">Tel</label>
-                                <input type="tel" name="phone-number" placeholder="Phone number" class="sf__input">
-                            </div>
-                            <div class="sf__line">
-                                <label for="password" class="sf__label">Password</label>
-                                <input type="password" name="password" class="sf__input" placeholder="Password">
-                            </div>
-                            <div class="sf__line">
-                                <label for="cost" class="sf__label">number</label>
-                                <input type="number" name="cost" class="sf__input" id="cost">
-                            </div>
-                            <div class="sf__line">
-                                <label for="search" class="sf__label">search</label>
-                                <input type="search" name="search" class="sf__input" id="search">
-                            </div>
-                            <div class="sf__line">
-                                <label for="url" class="sf__label">URL</label>
-                                <input type="url" name="url" id="url" class="sf__input"
-                                       placeholder="https://example.com" pattern="https://.*" size="30" required/>
-                            </div>
-
-                        </div>
-                        <div>
-                            <span class="hub__code">.sf__label</span>
-                            <span class="hub__code">.sf__textarea</span>
-                        </div>
-                        <div class="hub-example">
-                            <div class="sf__line">
-                                <label for="comment" class="sf__label">comment</label>
-                                <textarea name="comment" placeholder="Your comment" class="sf__textarea">Add your comment here</textarea>
-                            </div>
-                        </div>
-                        <div>
+                            Text fields
                             <span class="hub__code">.sf__label</span>
                             <span class="hub__code">.sf__input</span>
                         </div>
                         <div class="hub-example">
-
                             <div class="sf__line">
-                                <label for="game-time" class="sf__label">time</label>
-                                <input type="time" name="game-time" class="sf__input" id="game-time">
+                                <label for="sf-text" class="sf__label">text</label>
+                                <input type="text" id="sf-text" class="sf__input" placeholder="Your name">
                             </div>
                             <div class="sf__line">
-                                <label for="date" class="sf__label">date</label>
-                                <input type="date" name="date" id="date" class="sf__input">
+                                <label for="sf-email" class="sf__label">email</label>
+                                <input type="email" id="sf-email" class="sf__input" placeholder="Email address">
                             </div>
                             <div class="sf__line">
-                                <label for="datetime" class="sf__label">datetime-local</label>
-                                <input type="datetime-local" name="datetime" class="sf__input" id="datetime">
+                                <label for="sf-tel" class="sf__label">tel</label>
+                                <input type="tel" id="sf-tel" class="sf__input" placeholder="Phone number">
                             </div>
                             <div class="sf__line">
-                                <label for="month" class="sf__label">month</label>
-                                <input type="month" name="month" class="sf__input" id="month">
-                            </div>
-
-                            <div class="sf__line">
-                                <label for="week" class="sf__label">week</label>
-                                <input type="week" name="week" class="sf__input" id="week">
-                            </div>
-                        </div>
-                        <div>
-                            <p>Specific inputs
-                                <span class="hub__code">.sf__label</span>
-                                <span class="hub__code">.sf__input</span>
-                            </p>
-                        </div>
-                        <div class="hub-example">
-                            <div class="sf__line">
-                                <label for="range" class="sf__label">range</label>
-                                <input type="range" name="range" class="sf__input" id="range">
+                                <label for="sf-password" class="sf__label">password</label>
+                                <input type="password" id="sf-password" class="sf__input" placeholder="Password">
                             </div>
                             <div class="sf__line">
-                                <label for="color" class="sf__label">color</label>
-                                <input type="color" name="color" class="sf__input" id="color">
+                                <label for="sf-number" class="sf__label">number</label>
+                                <input type="number" id="sf-number" class="sf__input">
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-search" class="sf__label">search</label>
+                                <input type="search" id="sf-search" class="sf__input">
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-url" class="sf__label">url</label>
+                                <input type="url" id="sf-url" class="sf__input" placeholder="https://example.com">
                             </div>
                         </div>
                         <div>
-                            File
+                            Textarea
+                            <span class="hub__code">.sf__textarea</span>
                         </div>
                         <div class="hub-example">
                             <div class="sf__line">
-                                <label for="file" class="sf__label">Choose file:</label>
-                                <input type="file" class="sf__input" id="file">
+                                <label for="sf-comment" class="sf__label">comment</label>
+                                <textarea id="sf-comment" class="sf__textarea" placeholder="Your comment"></textarea>
+                            </div>
+                        </div>
+                        <div>
+                            Date and time
+                            <span class="hub__code">.sf__input</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="sf__line">
+                                <label for="sf-time" class="sf__label">time</label>
+                                <input type="time" id="sf-time" class="sf__input">
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-date" class="sf__label">date</label>
+                                <input type="date" id="sf-date" class="sf__input">
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-datetime" class="sf__label">datetime-local</label>
+                                <input type="datetime-local" id="sf-datetime" class="sf__input">
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-month" class="sf__label">month</label>
+                                <input type="month" id="sf-month" class="sf__input">
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-week" class="sf__label">week</label>
+                                <input type="week" id="sf-week" class="sf__input">
+                            </div>
+                        </div>
+                        <div>
+                            Specific inputs
+                            <span class="hub__code">.sf__input</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="sf__line">
+                                <label for="sf-range" class="sf__label">range</label>
+                                <input type="range" id="sf-range" class="sf__input">
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-color" class="sf__label">color</label>
+                                <input type="color" id="sf-color" class="sf__input" value="#003cff">
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-file" class="sf__label">file</label>
+                                <input type="file" id="sf-file" class="sf__input">
+                            </div>
+                        </div>
+                        <div>
+                            Select
+                            <span class="hub__code">.sf__select</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="sf__line">
+                                <label for="sf-select" class="sf__label">select</label>
+                                <select id="sf-select" class="sf__select">
+                                    <option selected>Mercury</option>
+                                    <option>Venus</option>
+                                    <option>Earth</option>
+                                </select>
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-select-multi" class="sf__label">select multiple</label>
+                                <select id="sf-select-multi" class="sf__select" multiple>
+                                    <option selected>Mercury</option>
+                                    <option>Venus</option>
+                                    <option>Earth</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            States
+                            <span class="hub__code">.sf__input--error</span>
+                            <span class="hub__code">.sf__select--error</span>
+                            <span class="hub__code">.sf__textarea--error</span>
+                            <span class="hub__code">disabled</span>
+                            <span class="hub__code">readonly</span>
+                            <span class="hub__code">required</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="sf__line">
+                                <label for="sf-error" class="sf__label">error</label>
+                                <input type="text" id="sf-error" class="sf__input sf__input--error" placeholder="Your name">
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-select-error" class="sf__label">select error</label>
+                                <select id="sf-select-error" class="sf__select sf__select--error">
+                                    <option>Choose a planet</option>
+                                </select>
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-textarea-error" class="sf__label">textarea error</label>
+                                <textarea id="sf-textarea-error" class="sf__textarea sf__textarea--error" placeholder="Your comment"></textarea>
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-disabled" class="sf__label">disabled</label>
+                                <input type="text" id="sf-disabled" class="sf__input" value="Locked value" disabled>
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-readonly" class="sf__label">readonly</label>
+                                <input type="text" id="sf-readonly" class="sf__input" value="ORD-1842" readonly>
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-required" class="sf__label">required</label>
+                                <input type="text" id="sf-required" class="sf__input" placeholder="Required field" required>
+                            </div>
+                        </div>
+                        <div>
+                            Checkbox and radio
+                        </div>
+                        <div class="hub-example">
+                            <div class="hub-choice-list">
+                                <label class="sf__label">
+                                    <input type="checkbox" checked>
+                                    Checked
+                                </label>
+                                <label class="sf__label">
+                                    <input type="checkbox">
+                                    Unchecked
+                                </label>
+                                <label class="sf__label">
+                                    <input type="checkbox" disabled>
+                                    Disabled
+                                </label>
+                                <label class="sf__label">
+                                    <input type="checkbox" checked disabled>
+                                    Checked disabled
+                                </label>
+                                <label class="sf__label">
+                                    <input type="radio" name="sf-radio" checked>
+                                    Selected
+                                </label>
+                                <label class="sf__label">
+                                    <input type="radio" name="sf-radio">
+                                    Unselected
+                                </label>
+                                <label class="sf__label">
+                                    <input type="radio" name="sf-radio-disabled" disabled>
+                                    Disabled
+                                </label>
+                                <label class="sf__label">
+                                    <input type="radio" name="sf-radio-disabled" checked disabled>
+                                    Checked disabled
+                                </label>
+                            </div>
+                        </div>
+                        <div>
+                            Switch
+                            <span class="hub__code">.sp-switch</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="hub-choice-list">
+                                <label class="sf__label">
+                                    <input type="checkbox" class="sp-switch">
+                                    Off
+                                </label>
+                                <label class="sf__label">
+                                    <input type="checkbox" class="sp-switch" checked>
+                                    On
+                                </label>
+                                <label class="sf__label">
+                                    <input type="checkbox" class="sp-switch" disabled>
+                                    Disabled
+                                </label>
+                                <label class="sf__label">
+                                    <input type="checkbox" class="sp-switch" checked disabled>
+                                    On disabled
+                                </label>
+                            </div>
+                        </div>
+                        <div>
+                            Radio group
+                            <span class="hub__code">.sp-radio-group</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="sp-radio-group">
+                                <label class="sp-radio-group__item">
+                                    <input type="radio" name="sf-radio-group" class="sp-radio-group-item__radio" checked>
+                                    <span class="sp-radio-group-item__text">Day</span>
+                                </label>
+                                <label class="sp-radio-group__item">
+                                    <input type="radio" name="sf-radio-group" class="sp-radio-group-item__radio">
+                                    <span class="sp-radio-group-item__text">Week</span>
+                                </label>
+                                <label class="sp-radio-group__item">
+                                    <input type="radio" name="sf-radio-group" class="sp-radio-group-item__radio">
+                                    <span class="sp-radio-group-item__text">Month</span>
+                                </label>
+                                <label class="sp-radio-group__item">
+                                    <input type="radio" name="sf-radio-group" class="sp-radio-group-item__radio" disabled>
+                                    <span class="sp-radio-group-item__text">Year</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div>
+                            Radio toggle
+                            <span class="hub__code">.sp-radio-toggle</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="sp-radio-toggle">
+                                <label class="sp-radio-toggle__label">
+                                    <input type="radio" name="sf-radio-toggle" checked>
+                                    <span class="sp-radio-toggle__text">Newest</span>
+                                </label>
+                                <label class="sp-radio-toggle__label">
+                                    <input type="radio" name="sf-radio-toggle">
+                                    <span class="sp-radio-toggle__text">Price</span>
+                                </label>
+                                <label class="sp-radio-toggle__label">
+                                    <input type="radio" name="sf-radio-toggle">
+                                    <span class="sp-radio-toggle__text">Rating</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div>
+                            Radio box
+                            <span class="hub__code">.sp-radio-box</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="sp-radio-box-wrapper">
+                                <label class="sp-radio-box__label">
+                                    <input class="sp-radio-box__input" type="radio" name="sf-radio-box">
+                                    <div class="sp-radio-box-card">
+                                        <div class="sp-radio-box-card__example">
+                                            <img src="assets/hub-cactus.svg" alt="">
+                                        </div>
+                                        <div class="sp-radio-box__text">Plant</div>
+                                    </div>
+                                </label>
+                                <label class="sp-radio-box__label">
+                                    <input checked class="sp-radio-box__input" type="radio" name="sf-radio-box">
+                                    <div class="sp-radio-box-card">
+                                        <div class="sp-radio-box-card__example">
+                                            <img src="assets/hub-box.svg" alt="">
+                                        </div>
+                                        <div class="sp-radio-box__text">Box</div>
+                                    </div>
+                                </label>
+                                <label class="sp-radio-box__label">
+                                    <input class="sp-radio-box__input" type="radio" name="sf-radio-box">
+                                    <div class="sp-radio-box-card">
+                                        <div class="sp-radio-box-card__example">
+                                            <img src="assets/hub-clock.svg" alt="">
+                                        </div>
+                                        <div class="sp-radio-box__text">Watch</div>
+                                    </div>
+                                </label>
                             </div>
                         </div>
                     </div>
-
-
                 </div>
 
-                <div class="hub-form-demo">
-                    <h2>Forms playground</h2>
-
-                    <section class="hub-demo-forms grid-c-4">
-                        <div class="hub-form-demo sf">
-                            <div class="hub-form__title">Inputs Full Width</div>
-                            <div class="hub-form__subtitle">
-                                Width 100%
-                            </div>
+                <div class="hub-form-demo" id="forms-recipes">
+                    <h2>Recipes</h2>
+                    <div class="grid-hub hub__grid-border">
+                        <div>
+                            Label beside the field
+                            <span class="hub__code">.sf__label</span>
+                        </div>
+                        <div class="hub-example">
                             <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Name
-                                    <input type="text" class="sf__input fw" placeholder="Name">
-                                </label>
+                                <label for="sf-recipe-inline" class="sf__label">Name</label>
+                                <input type="text" id="sf-recipe-inline" class="sf__input" placeholder="Name">
                             </div>
-                            <div class="sf__line">
+                        </div>
+                        <div>
+                            Label above the field
+                            <span class="hub__code">.sf__label--col</span>
+                        </div>
+                        <div class="hub-example">
+                            <label class="sf__label sf__label--col">
+                                Name
+                                <input type="text" class="sf__input" placeholder="Name">
+                            </label>
+                        </div>
+                        <div>
+                            Fieldset
+                            <span class="hub__code">.sf__fieldset</span>
+                            <span class="hub__code">.sf__legend</span>
+                        </div>
+                        <div class="hub-example">
+                            <fieldset class="sf__fieldset">
+                                <legend class="sf__legend">Contacts</legend>
+                                <div class="sf__line">
+                                    <label class="sf__label sf__label--col">
+                                        Email
+                                        <input type="email" class="sf__input fw" placeholder="my@mail.com">
+                                    </label>
+                                </div>
+                                <div class="sf__line">
+                                    <label class="sf__label sf__label--col">
+                                        Phone
+                                        <input type="tel" class="sf__input fw" placeholder="Phone number">
+                                    </label>
+                                </div>
+                            </fieldset>
+                        </div>
+                        <div>
+                            Form footer
+                            <span class="hub__code">.sf__form</span>
+                            <span class="hub__code">.sf__footer</span>
+                        </div>
+                        <div class="hub-example">
+                            <form class="sf sf__form" action="#" onsubmit="event.preventDefault()">
                                 <label class="sf__label sf__label--col">
                                     Email
                                     <input type="email" class="sf__input fw" placeholder="my@mail.com">
                                 </label>
-                            </div>
-                            <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Password
-                                    <input type="password" class="sf__input fw">
-                                </label>
-                            </div>
-                            <div class="sf__footer">
-                                <a href="#" class="btn fw">
-                                    Create account
-                                </a>
-                            </div>
+                                <div class="sf__footer">
+                                    <button class="btn fw" type="submit">Continue</button>
+                                </div>
+                            </form>
                         </div>
-
-                        <div class="hub-form-demo sf">
-                            <div class="hub-form__title">Inputs Normal</div>
-                            <div class="hub-form__subtitle">
-                                Width 200px
-                            </div>
-                            <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Name
-                                    <input type="text" class="sf__input" placeholder="Name">
-                                </label>
-                            </div>
-                            <div class="sf__line">
+                        <div>
+                            Field and button in one row
+                            <span class="hub__code">.btn-pan</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="btn-pan btn-pan--thin hub-btn-bot-pan">
                                 <label class="sf__label sf__label--col">
                                     Email
                                     <input type="email" class="sf__input" placeholder="my@mail.com">
                                 </label>
-                            </div>
-                            <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Password
-                                    <input type="password" class="sf__input">
-                                </label>
-                            </div>
-                            <div class="sf__footer">
-                                <a href="#" class="btn">
-                                    Create account
-                                </a>
+                                <button class="btn" type="button">Subscribe</button>
                             </div>
                         </div>
-                        <div class="hub-form-demo sf">
-                            <div class="hub-form__title">Inputs Medium</div>
-                            <div class="hub-form__subtitle">
-                                Width 160px
-                            </div>
-                            <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Name
-                                    <input type="text" class="sf__input sf__input--m" placeholder="Name">
-                                </label>
-                            </div>
-                            <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Email
-                                    <input type="email" class="sf__input sf__input--m" placeholder="my@mail.com">
-                                </label>
-                            </div>
-                            <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Password
-                                    <input type="password" class="sf__input sf__input--m">
-                                </label>
-                            </div>
-                            <div class="sf__footer">
-                                <a href="#" class="btn">
-                                    Create account
-                                </a>
-                            </div>
-                        </div>
-
-                        <div class="hub-form-demo sf">
-                            <div class="hub-form__title">Inputs Small</div>
-                            <div class="hub-form__subtitle">
-                                Width 92px
-                            </div>
-                            <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Name
-                                    <input type="text" class="sf__input sf__input--s" placeholder="Name">
-                                </label>
-                            </div>
-                            <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Email
-                                    <input type="email" class="sf__input sf__input--s" placeholder="my@mail.com">
-                                </label>
-                            </div>
-                            <div class="sf__line">
-                                <label class="sf__label sf__label--col">
-                                    Password
-                                    <input type="password" class="sf__input sf__input--s">
-                                </label>
-                            </div>
-                            <div class="sf__footer">
-                                <a href="#" class="btn">
-                                    Create account
-                                </a>
-                            </div>
-                        </div>
-
-                    </section>
-
-                    <section class="hub-demo-forms">
-                        <h4>filter with regular inputs</h4>
-                        <div class="hub-demo-filter">
-                            <label class="sf__label sf__label--col">
-                                Year
-                                <select class="sf__select">
-                                    <option value="2019">2019</option>
-                                    <option value="2018">2018</option>
-                                </select>
-                            </label>
-                            <label class="sf__label sf__label--col">
-                                Date
-                                <input type="date" class="sf__input">
-                            </label>
-
-                            <label class="sf__label sf__label--col">
-                                Sex
-                                <select class="sf__select">
-                                    <option value="any">Any</option>
-                                    <option value="male">Male</option>
-                                    <option value="female">Female</option>
-                                </select>
-                            </label>
-                            <div class="btn">
-                                Apply
-                            </div>
-                            <div class="btn btn--outline">
-                                <svg>
-                                    <use href="../img/sp5sprite.svg#rotate-ccw"></use>
-                                </svg>
-                                Reset
-                            </div>
-                        </div>
-
-                    </section>
-                    <section class="hub-demo-forms">
-                        <h4>filter with auto-width inputs</h4>
-                        <div class="hub-demo-filter">
-                            <label class="sf__label sf__label--col">
-                                Year
-                                <select class="sf__select sf__select--a">
-                                    <option value="2019">2019</option>
-                                    <option value="2018">2018</option>
-                                </select>
-                            </label>
-                            <label class="sf__label sf__label--col">
-                                Date
-                                <input type="date" class="sf__input sf__input--a">
-                            </label>
-
-                            <label class="sf__label sf__label--col">
-                                Sex
-                                <select class="sf__select sf__select--a">
-                                    <option value="any">Any</option>
-                                    <option value="male">Male</option>
-                                    <option value="female">Female</option>
-                                    <option value="female">FemaleFemale</option>
-                                </select>
-                            </label>
-                            <div class="btn">
-                                Apply
-                            </div>
-                            <div class="btn btn--outline">
-                                <svg>
-                                    <use href="../img/sp5sprite.svg#rotate-ccw"></use>
-                                </svg>
-                                Reset
-                            </div>
-                        </div>
-
-                    </section>
-                    <section class="hub-demo-sort">
-                        <div class="btn btn--micro">
-                            By price
-                            <svg>
-                                <use href="../img/sp5sprite.svg#chevron-down"></use>
-                            </svg>
-                        </div>
-                    </section>
-
-                    <h2>btn line</h2>
-                    <section class="hub-demo-section">
-                        <h3>btn types</h3>
-
-                        <div class="grid-c-4">
-                            <div>a</div>
-                            <div>button</div>
-                            <div>div</div>
-                            <div>span</div>
-                            <div>
-                                <a href="#" class="btn">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#check"></use>
-                                    </svg>
-                                    a.btn
-                                </a>
-                            </div>
-                            <div>
-                                <button class="btn">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#check"></use>
-                                    </svg>
-                                    button.btn
-                                </button>
-                            </div>
-                            <div>
-                                <div class="btn">
-                                    <svg>
-                                        <use href="../img/sp5sprite.svg#check"></use>
-                                    </svg>
-                                    div.btn
-                                </div>
-                            </div>
-                            <div>
-                            <span class="btn">
-                                <svg>
-                                    <use href="../img/sp5sprite.svg#check"></use>
-                                </svg>
-                                span.btn
-                            </span>
-                            </div>
-                        </div>
-
-                    </section>
-                    <section class="hub-demo-section">
-                        <h3>forms</h3>
-                        <div>
-                            <form action="/" method="post" class="sf__form">
-                                <div class="sf__line">
-                                    <label class="sf__label sf__label--col">
-                                        Name
-                                        <input type="text" class="sf__input" placeholder="Name">
-                                    </label>
-                                </div>
-                                <div class="sf__line">
-
-                                    <label class="sf__label sf__label--col">
-                                        Email
-                                        <input type="email" class="sf__input" placeholder="mail">
-                                    </label>
-                                </div>
-                                <div class="sf__line">
-                                    <a href="#" class="btn">
-                                        Register
-                                    </a>
-                                </div>
-                            </form>
-
-                            <div class="btn-pan hub-btn-bot-pan">
-                                <label class="sf__label sf__label--col">
-                                    Name
-                                    <input type="text" class="sf__input" placeholder="Name">
-                                </label>
-
-                                <label class="sf__label sf__label--col">
-                                    Email
-                                    <input type="email" class="sf__input" placeholder="mail">
-                                </label>
-
-                                <a href="#" class="btn">
-                                    Register
-                                </a>
-                            </div>
-                        </div>
-                    </section>
+                    </div>
                 </div>
 
+                <div class="hub-form-demo" id="forms-examples">
+                    <h2>Examples</h2>
+                    <div class="hub-sample-grid">
+                        <div class="hub-sample">
+                            <h3>Sign in</h3>
+                            <form class="sf sf__form" action="#" onsubmit="event.preventDefault()">
+                                <label class="sf__label sf__label--col">
+                                    Email
+                                    <input type="email" class="sf__input fw" placeholder="my@mail.com" required>
+                                </label>
+                                <label class="sf__label sf__label--col">
+                                    Password
+                                    <input type="password" class="sf__input fw" required>
+                                </label>
+                                <label class="sf__label">
+                                    <input type="checkbox">
+                                    Remember me
+                                </label>
+                                <div class="sf__footer">
+                                    <button class="btn fw" type="submit">Sign in</button>
+                                </div>
+                                <a href="#forms-examples">Forgot password</a>
+                            </form>
+                        </div>
+                        <div class="hub-sample">
+                            <h3>Create account</h3>
+                            <form class="sf sf__form" action="#" onsubmit="event.preventDefault()">
+                                <label class="sf__label sf__label--col">
+                                    Name
+                                    <input type="text" class="sf__input fw" placeholder="Name">
+                                </label>
+                                <label class="sf__label sf__label--col">
+                                    Email
+                                    <input type="email" class="sf__input fw sf__input--error" value="not-an-email">
+                                </label>
+                                <label class="sf__label sf__label--col">
+                                    Password
+                                    <input type="password" class="sf__input fw">
+                                </label>
+                                <label class="sf__label sf__label--col">
+                                    Confirm password
+                                    <input type="password" class="sf__input fw">
+                                </label>
+                                <label class="sf__label">
+                                    <input type="checkbox" required>
+                                    I agree to the terms
+                                </label>
+                                <div class="sf__footer">
+                                    <button class="btn fw" type="submit">Create account</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="hub-sample hub-sample--wide">
+                            <h3>Profile</h3>
+                            <form class="sf sf__form" action="#" onsubmit="event.preventDefault()">
+                                <div class="hub-form-split">
+                                    <fieldset class="sf__fieldset">
+                                        <legend class="sf__legend">Account</legend>
+                                        <label class="sf__label sf__label--col">
+                                            Display name
+                                            <input type="text" class="sf__input fw" value="Alex Rivera">
+                                        </label>
+                                        <label class="sf__label sf__label--col">
+                                            Website
+                                            <input type="url" class="sf__input fw" placeholder="https://example.com">
+                                        </label>
+                                        <label class="sf__label sf__label--col">
+                                            Avatar
+                                            <input type="file" class="sf__input fw">
+                                        </label>
+                                    </fieldset>
+                                    <fieldset class="sf__fieldset">
+                                        <legend class="sf__legend">Contacts</legend>
+                                        <label class="sf__label sf__label--col">
+                                            Phone
+                                            <input type="tel" class="sf__input fw" placeholder="Phone number">
+                                        </label>
+                                        <label class="sf__label sf__label--col">
+                                            Bio
+                                            <textarea class="sf__textarea" placeholder="A short bio"></textarea>
+                                        </label>
+                                        <label class="sf__label">
+                                            <input type="checkbox" class="sp-switch" checked>
+                                            Email notifications
+                                        </label>
+                                    </fieldset>
+                                </div>
+                                <div class="sf__footer btn-pan btn-pan--right btn-pan--thin">
+                                    <button class="btn btn--outline" type="button">Cancel</button>
+                                    <button class="btn" type="submit">Save profile</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="hub-sample hub-sample--wide">
+                            <h3>Catalog filter</h3>
+                            <form class="hub-demo-filter" action="#" onsubmit="event.preventDefault()">
+                                <label class="sf__label sf__label--col">
+                                    Search
+                                    <input type="search" class="sf__input" placeholder="Product name">
+                                </label>
+                                <label class="sf__label sf__label--col">
+                                    Category
+                                    <select class="sf__select">
+                                        <option>All</option>
+                                        <option>Tools</option>
+                                        <option>Parts</option>
+                                    </select>
+                                </label>
+                                <label class="sf__label sf__label--col">
+                                    Max price
+                                    <input type="number" class="sf__input sf__input--s" value="40">
+                                </label>
+                                <label class="sf__label">
+                                    <input type="checkbox" checked>
+                                    In stock
+                                </label>
+                                <button class="btn" type="submit">Apply</button>
+                                <button class="btn btn--outline" type="reset">
+                                    <svg><use href="../img/sp5sprite.svg#rotate-ccw"></use></svg>
+                                    Reset
+                                </button>
+                            </form>
+                        </div>
+                        <div class="hub-sample hub-sample--wide">
+                            <h3>Checkout</h3>
+                            <form class="sf sf__form" action="#" onsubmit="event.preventDefault()">
+                                <div class="hub-form-split">
+                                    <fieldset class="sf__fieldset">
+                                        <legend class="sf__legend">Shipping address</legend>
+                                        <label class="sf__label sf__label--col">
+                                            Street
+                                            <input type="text" class="sf__input fw" placeholder="Street">
+                                        </label>
+                                        <label class="sf__label sf__label--col">
+                                            City
+                                            <input type="text" class="sf__input fw" placeholder="City">
+                                        </label>
+                                        <label class="sf__label sf__label--col">
+                                            Country
+                                            <select class="sf__select fw">
+                                                <option>Armenia</option>
+                                                <option>Georgia</option>
+                                                <option>Other</option>
+                                            </select>
+                                        </label>
+                                        <label class="sf__label sf__label--col">
+                                            Postal code
+                                            <input type="text" class="sf__input sf__input--s" placeholder="0000">
+                                        </label>
+                                    </fieldset>
+                                    <fieldset class="sf__fieldset">
+                                        <legend class="sf__legend">Delivery</legend>
+                                        <div class="sp-radio-group">
+                                            <label class="sp-radio-group__item">
+                                                <input type="radio" name="checkout-delivery" class="sp-radio-group-item__radio" checked>
+                                                <span class="sp-radio-group-item__text">Courier</span>
+                                            </label>
+                                            <label class="sp-radio-group__item">
+                                                <input type="radio" name="checkout-delivery" class="sp-radio-group-item__radio">
+                                                <span class="sp-radio-group-item__text">Pickup</span>
+                                            </label>
+                                            <label class="sp-radio-group__item">
+                                                <input type="radio" name="checkout-delivery" class="sp-radio-group-item__radio">
+                                                <span class="sp-radio-group-item__text">Post</span>
+                                            </label>
+                                        </div>
+                                        <p>Payment</p>
+                                        <div class="sp-radio-box-wrapper">
+                                            <label class="sp-radio-box__label">
+                                                <input class="sp-radio-box__input" type="radio" name="checkout-pay" checked>
+                                                <div class="sp-radio-box-card">
+                                                    <div class="sp-radio-box-card__example" style="background-color:#0aaeb3;"></div>
+                                                    <div class="sp-radio-box__text">Card</div>
+                                                </div>
+                                            </label>
+                                            <label class="sp-radio-box__label">
+                                                <input class="sp-radio-box__input" type="radio" name="checkout-pay">
+                                                <div class="sp-radio-box-card">
+                                                    <div class="sp-radio-box-card__example" style="background-color:#ce0a4f;"></div>
+                                                    <div class="sp-radio-box__text">Cash</div>
+                                                </div>
+                                            </label>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="sf__footer btn-pan btn-pan--right btn-pan--thin">
+                                    <button class="btn" type="submit">Place order</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
             </section>
             <!-- /forms -->
+
+
 
             <!--  UI Sizes  -->
             <section class="hub__section sp-tab sp-tab-7">
@@ -3168,6 +2969,24 @@
 
     </footer>
 </div>
+
+
+<script>
+    (function () {
+        var group = document.getElementById('ui-radio-tabs');
+        var panels = document.querySelectorAll('#ui-radio-panels .sp-tab-section');
+        if (!group || !panels.length) {
+            return;
+        }
+        group.querySelectorAll('.sp-radio-group-item__radio').forEach(function (item, i) {
+            item.addEventListener('click', function () {
+                panels.forEach(function (panel, j) {
+                    panel.classList.toggle('sp-tab-section--active', j === i);
+                });
+            });
+        });
+    })();
+</script>
 
 <script src="../js/astrum.js"></script>
 <script src="assets/hubjs/hub.js"></script>

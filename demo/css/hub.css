@@ -1411,6 +1411,96 @@ a.header-center-nav__item {
     padding: var(--gf) var(--gap);
 }
 
+.hub-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gf);
+    margin: 0 0 var(--gap);
+}
+
+.hub-jump a {
+    display: inline-flex;
+    align-items: center;
+    height: var(--ui-size-s);
+    padding: 0 12px;
+    border-radius: var(--ui-radius);
+    background: var(--ui-bg-100);
+    color: var(--ui-color-text);
+    text-decoration: none;
+}
+
+.hub-jump a:hover {
+    background: var(--ui-input-bg-active);
+    color: var(--ui-color-text-active);
+}
+
+.hub-lead {
+    margin: 0 0 var(--gap);
+    color: var(--color-text-grey);
+}
+
+.hub-sample-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--gap);
+}
+
+.hub-sample {
+    padding: var(--gap);
+    border-radius: var(--gap);
+    background: var(--color-white);
+    box-shadow: var(--sp-shadow-inset);
+}
+
+.hub-sample h3 {
+    margin-top: 0;
+}
+
+.hub-sample--wide {
+    grid-column: 1 / -1;
+}
+
+.hub-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--gf);
+}
+
+.hub-toolbar .sf__input,
+.hub-toolbar .sf__select {
+    width: 200px;
+}
+
+.hub-dialog-card {
+    max-width: 420px;
+    padding: var(--gap);
+    border-radius: var(--gap);
+    background: var(--color-white);
+    box-shadow: var(--sp-shadow-m);
+}
+
+.hub-choice-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gf);
+}
+
+.hub-form-split {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--gap);
+}
+
+#ui-catalog,
+#ui-recipes,
+#ui-examples,
+#forms-catalog,
+#forms-recipes,
+#forms-examples {
+    scroll-margin-top: 88px;
+}
+
 .hub-size-arrow-hor {
     background-image: linear-gradient(to top, transparent 0, transparent 8px, var(--color-text) 8px, transparent 9px, transparent 16px);
     background-position: center;
