@@ -577,9 +577,19 @@
         window.requestAnimationFrame(tick);
     }
 
+    function applyStoredTheme() {
+        var saved = loadTheme();
+        if (saved) {
+            applyTheme(saved, false);
+            return true;
+        }
+        return false;
+    }
+
     function initHubber() {
         var hubber = document.querySelector('.hubber');
         if (!hubber) {
+            applyStoredTheme();
             return;
         }
 
@@ -664,10 +674,7 @@
             }
         });
 
-        var saved = loadTheme();
-        if (saved) {
-            applyTheme(saved, false);
-        } else {
+        if (!applyStoredTheme()) {
             syncHubberUi();
         }
 

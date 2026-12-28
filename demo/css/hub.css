@@ -327,7 +327,7 @@ a.header-center-nav__item {
 }
 
 @media screen and (max-width: 768px) {
-    .grid-hub, grid-hub-1-2 {
+    .grid-hub, .grid-hub-1-2, .hub-colors-layout {
         grid-template-columns: 1fr;
         gap: var(--gf);
     }
@@ -1802,3 +1802,202 @@ html:has(.body--notify-demo) {
 .hub-notify-bgbar__btn[data-notify-bg="paper"] {
     background: linear-gradient(180deg, #f7f1e3 0%, #d9e7f5 100%);
 }
+
+/* Colors page */
+.hub-colors-page {
+    padding-bottom: 32px;
+}
+
+.hub-colors-lead {
+    color: var(--color-text-grey);
+    margin: 0 0 16px;
+}
+
+.hub-colors-layout {
+    display: grid;
+    grid-template-columns: minmax(260px, 300px) minmax(0, 1fr);
+    gap: var(--gap);
+    align-items: start;
+}
+
+.hub-colors-aside {
+    position: sticky;
+    top: calc(var(--header-height) + 12px);
+    max-height: calc(100vh - var(--header-height) - 24px);
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gf);
+    padding-right: 4px;
+}
+
+.hub-colors-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gf);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding-bottom: 4px;
+    background: var(--color-bg);
+}
+
+.hub-colors-toolbar .btn {
+    flex: 1 1 auto;
+}
+
+.hub-color-group.sp-details {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.hub-color-group.sp-details:hover {
+    box-shadow: var(--sp-shadow-s);
+}
+
+.hub-color-group__summary {
+    justify-content: space-between;
+    padding: 10px 12px;
+}
+
+.hub-color-group__title {
+    font-family: var(--wf3);
+    font-size: 0.9rem;
+}
+
+.hub-color-group__count {
+    margin-left: auto;
+    margin-right: 8px;
+    color: var(--color-text-grey);
+    font-size: var(--size-text-note);
+}
+
+.hub-color-group__body {
+    display: flex;
+    flex-direction: column;
+}
+
+.hub-color-token {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr) 76px 28px;
+    gap: 8px;
+    align-items: center;
+    padding: 6px 10px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.hub-color-token.is-dirty {
+    background: var(--ui-input-bg-active);
+}
+
+.hub-color-token__swatch-hit {
+    position: relative;
+    width: 36px;
+    height: 28px;
+    cursor: pointer;
+    border-radius: 6px;
+    overflow: hidden;
+    background-image:
+        linear-gradient(45deg, #d0d0d0 25%, transparent 25%),
+        linear-gradient(-45deg, #d0d0d0 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #d0d0d0 75%),
+        linear-gradient(-45deg, transparent 75%, #d0d0d0 75%);
+    background-size: 8px 8px;
+    background-position: 0 0, 0 4px, 4px -4px, -4px 0;
+}
+
+.hub-color-token__swatch {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.hub-color-token__picker {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    padding: 0;
+}
+
+.hub-color-token__meta {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.hub-color-token__name {
+    border: 0;
+    background: none;
+    padding: 0;
+    text-align: left;
+    font-family: var(--wf3);
+    font-size: 0.72rem;
+    color: var(--color-text);
+    cursor: pointer;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.hub-color-token__name:hover {
+    color: var(--color-primary);
+}
+
+.hub-color-token__alias {
+    color: var(--color-text-light-grey);
+    font-size: 0.68rem;
+}
+
+.hub-color-token__hex {
+    width: 76px;
+    height: 28px;
+    border: 1px solid var(--ui-color-border);
+    border-radius: 6px;
+    padding: 0 6px;
+    font-family: monospace;
+    font-size: 0.75rem;
+    background: var(--ui-input-bg);
+    color: var(--ui-color-text);
+}
+
+.hub-color-token__reset {
+    width: 28px;
+    min-width: 28px;
+    padding: 0;
+}
+
+.hub-colors-preview {
+    min-width: 0;
+}
+
+.hub-colors-preview .void-chamber {
+    overflow: auto;
+    padding: 16px;
+}
+
+.hub-colors-preview .main-hull {
+    grid-template-columns: minmax(180px, 220px) minmax(0, 1fr);
+}
+
+.hub-colors-preview .command-bridge {
+    flex-wrap: wrap;
+}
+
+.hub-colors-preview .warp-gateway {
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-width: 768px) {
+    .hub-colors-aside {
+        position: static;
+        max-height: none;
+    }
+}
+
