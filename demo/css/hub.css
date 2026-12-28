@@ -167,6 +167,11 @@
     transition: var(--trans);
 }
 
+a.header-center-nav__item {
+    display: inline-block;
+    text-decoration: none;
+}
+
 .header-center-nav__item:hover {
     background: var(--ui-input-bg-disabled);
 }
