@@ -357,6 +357,103 @@ a.header-center-nav__item {
     padding: 8px 24px 0 0;
 }
 
+.hub-sprite-howto h2,
+.hub-sprite-howto h3 {
+    margin-top: 0;
+}
+
+.hub-sprite-howto h3 {
+    margin: 24px 0 12px;
+}
+
+.hub-sprite-kinds {
+    gap: var(--gap);
+    margin-bottom: 8px;
+}
+
+.hub-sprite-kind {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 18px;
+    border-radius: 8px;
+    background: var(--color-bg);
+}
+
+.hub-sprite-kind h3 {
+    margin: 0;
+}
+
+.hub-sprite-kind .hub-layout-note {
+    margin: 0;
+}
+
+.hub-sprite-kind .hub-sprite-code {
+    margin-bottom: 0;
+}
+
+.hub-sprite-kind__sizes {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+    min-height: 32px;
+}
+
+.hub-sprite-code {
+    display: block;
+    margin: 0 0 12px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: #1c7be2;
+    color: #fff;
+    font-size: 0.8rem;
+    line-height: 1.45;
+    white-space: pre-wrap;
+    overflow-x: auto;
+}
+
+
+.hub-sprite-itext__card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 18px;
+    border-radius: 8px;
+    background: var(--color-bg);
+}
+
+.hub-sprite-itext__title {
+    font-weight: 600;
+    color: var(--color-text-heading);
+}
+
+.hub-sprite-itext .itext-pan {
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+    gap: var(--gap);
+}
+
+.hub-sprite-itext .itext-pan [class*='itext-'] {
+    margin-right: 0;
+}
+
+.hub-sprite-itext a {
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+.hub-sprite-itext a:hover {
+    color: var(--color-primary);
+}
+
+.hub-sprite-itext__sizes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 24px;
+}
+
 .hub__ol {
     padding: 0;
     margin: 0;
