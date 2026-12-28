@@ -313,6 +313,11 @@
         if (persist !== false) {
             saveTheme(tokens);
         }
+        notifyThemeChange();
+    }
+
+    function notifyThemeChange() {
+        document.dispatchEvent(new CustomEvent('astrum:themechange'));
     }
 
     function copyText(text, button) {
@@ -383,6 +388,7 @@
         }
         setToken(name, value);
         syncHubberUi();
+        notifyThemeChange();
     }
 
     function hub_setTheme(primary, secondary, accent, text, ui) {
@@ -407,6 +413,7 @@
         });
         clearSavedTheme();
         syncHubberUi();
+        notifyThemeChange();
     }
 
     function hub_copyTheme() {
@@ -707,6 +714,7 @@
     window.hub_setCustomColor = hub_setCustomColor;
     window.hub_setTheme = hub_setTheme;
     window.hub_SetOriginalColors = hub_SetOriginalColors;
+    window.hub_syncUi = syncHubberUi;
     window.hub_copyTheme = hub_copyTheme;
     window.hub_OriginColors = hub_OriginColors;
     window.hubPopover = hubPopover;

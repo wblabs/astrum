@@ -284,11 +284,56 @@
         });
     }
 
+    function syncHubber() {
+        if (typeof window.hub_syncUi === 'function') {
+            window.hub_syncUi();
+        }
+    }
+
+    var HUBBER_TOKENS = [
+        '--color-primary',
+        '--color-primary-light',
+        '--color-primary-dark',
+        '--color-secondary',
+        '--color-secondary-light',
+        '--color-secondary-dark',
+        '--color-accent',
+        '--color-accent-light',
+        '--color-accent-dark',
+        '--color-text',
+        '--ui-color-text',
+        '--ui-color-primary',
+        '--ui-color-primary-hover',
+        '--ui-color-primary-active',
+        '--ui-color-border-active',
+        '--ui-input-bg-active',
+        '--color-btn-sec',
+        '--color-btn-sec-hover'
+    ];
+
+    function absorbExternalTheme() {
+        HUBBER_TOKENS.forEach(function (name) {
+            if (!originals.hasOwnProperty(name)) {
+                return;
+            }
+            var hex = currentHex(name);
+            if (hex !== originals[name]) {
+                pageOverrides[name] = hex;
+            } else {
+                delete pageOverrides[name];
+            }
+        });
+        saveOverrides();
+        syncAllUi();
+        syncHubber();
+    }
+
     function applyToken(name, hex) {
         root.style.setProperty(name, hex);
         pageOverrides[name] = hex;
         syncAllUi();
         saveOverrides();
+        syncHubber();
     }
 
     function resetToken(name) {
@@ -299,6 +344,7 @@
         }
         syncAllUi();
         saveOverrides();
+        syncHubber();
     }
 
     function resetAll() {
@@ -314,6 +360,7 @@
             originals[token.name] = currentHex(token.name);
         });
         syncAllUi();
+        syncHubber();
     }
 
     function renderGroups(container) {
@@ -452,6 +499,8 @@
 
         bindUi();
         syncAllUi();
+        syncHubber();
+        document.addEventListener('astrum:themechange', absorbExternalTheme);
     }
 
     if (document.readyState === 'loading') {
