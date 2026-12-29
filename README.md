@@ -111,6 +111,7 @@ The CSS is organized in a logical, easy-to-understand structure:
 
 6. **Forms**
     - Input fields
+    - File input (`.sp-file`, optional drop zone `.sp-file--drop`)
     - Checkboxes and radio buttons
     - Select menus
     - Form layouts

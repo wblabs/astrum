@@ -1396,17 +1396,6 @@ a.header-center-nav__item {
     color: var(--color-text-grey);
 }
 
-.hub-demo-filter {
-    display: flex;
-    align-items: end;
-    gap: var(--gap);
-    padding: var(--gap);
-    margin: var(--gap) 0;
-    box-shadow: var(--sp-shadow-inset);
-    border-radius: var(--gap);
-    background: var(--ui-bg-100);
-}
-
 .hub-demo-sort {
     padding: var(--gf) var(--gap);
 }
@@ -1491,6 +1480,402 @@ a.header-center-nav__item {
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: var(--gap);
 }
+
+/* Space Juice form examples */
+.hub-juice-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.hub-juice {
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    box-shadow: var(--sp-shadow-s);
+}
+
+.hub-juice-mark {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    background-color: currentColor;
+    -webkit-mask: url(../assets/hub-lab.svg) center / contain no-repeat;
+    mask: url(../assets/hub-lab.svg) center / contain no-repeat;
+}
+
+.hub-juice-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.hub-juice h3 {
+    margin: 0;
+    padding: 2px 0 0;
+    font-size: var(--size-heading-s);
+}
+
+.hub-juice-kicker {
+    font-size: var(--size-text-note);
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-grey);
+}
+
+.hub-juice-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #ffe08a, #ffb946);
+    color: #192a3e;
+}
+
+.hub-juice-badge .hub-juice-mark {
+    width: 44px;
+    height: 44px;
+}
+
+.hub-juice .sf__fieldset {
+    min-width: 0;
+    margin-bottom: 0;
+    gap: 12px;
+}
+
+.hub-juice .sp-radio-group {
+    justify-content: flex-start;
+}
+
+.hub-juice .btn-pan {
+    flex-wrap: wrap;
+}
+
+.hub-juice button.sp-chip {
+    border: none;
+    font-family: inherit;
+}
+
+.hub-juice .sp-chip[hidden] {
+    display: none;
+}
+
+.hub-juice-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--gf) var(--gap);
+}
+
+#juice-mixer .hub-juice-row {
+    justify-content: flex-start;
+}
+
+.hub-juice-pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.hub-juice-pair > *,
+.hub-form-split > * {
+    min-width: 0;
+}
+
+.hub-juice-field {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: calc(var(--gf) / 2);
+    color: var(--ui-color-text);
+}
+
+.hub-juice-field .sp-file {
+    margin-top: 0;
+}
+
+.hub-juice-error {
+    font-size: var(--size-text-note);
+    color: var(--color-red);
+}
+
+.hub-juice-status {
+    padding: 10px 12px;
+    border-radius: var(--ui-radius);
+    background: var(--ui-input-bg-active);
+    color: var(--ui-color-text-active);
+    font-size: var(--size-text-note);
+}
+
+.hub-juice-space {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    padding: 24px;
+    overflow: hidden;
+    color: #fff;
+    background:
+        radial-gradient(1.5px 1.5px at 12% 22%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 78% 14%, #fff 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 64% 72%, rgba(255, 255, 255, 0.8) 50%, transparent 51%),
+        radial-gradient(1px 1px at 28% 84%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 90% 52%, rgba(255, 255, 255, 0.7) 50%, transparent 51%),
+        radial-gradient(1px 1px at 44% 10%, rgba(255, 255, 255, 0.7) 50%, transparent 51%),
+        radial-gradient(circle at 85% 90%, rgba(136, 90, 248, 0.55), transparent 45%),
+        radial-gradient(circle at 10% 0%, rgba(0, 67, 237, 0.55), transparent 50%),
+        #0d1433;
+}
+
+.hub-juice-login {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    padding: 0;
+    overflow: hidden;
+}
+
+.hub-juice-login__body {
+    align-self: center;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.hub-juice-brand {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-family: var(--wf2);
+    font-weight: bold;
+}
+
+.hub-juice-brand .hub-juice-mark {
+    width: 36px;
+    height: 36px;
+    color: #ffb946;
+}
+
+.hub-juice-orbit {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-height: 200px;
+}
+
+.hub-juice-orbit::before,
+.hub-juice-orbit::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 50%;
+}
+
+.hub-juice-orbit::before {
+    width: 190px;
+    height: 190px;
+    background: radial-gradient(circle, rgba(255, 185, 70, 0.35), transparent 70%);
+}
+
+.hub-juice-orbit::after {
+    width: 280px;
+    max-width: 100%;
+    height: 90px;
+    transform: rotate(-18deg);
+}
+
+.hub-juice-orbit__box {
+    width: 170px;
+    height: 170px;
+    color: #ffd36b;
+    transform: rotate(-8deg);
+}
+
+.hub-juice-space__tagline {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.hub-juice-preview {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: var(--gap);
+    background: var(--ui-bg-100);
+}
+
+.hub-juice-preview__art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--juice-glow, #885af8);
+    color: #192a3e;
+    transition: var(--ui-trans);
+}
+
+.hub-juice-preview__art .hub-juice-mark {
+    width: 52px;
+    height: 52px;
+}
+
+.hub-juice-preview__title {
+    font-family: var(--wf2);
+    font-weight: bold;
+}
+
+.hub-juice-order {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: var(--gap);
+    align-items: stretch;
+}
+
+.hub-juice-order__main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: calc(var(--ui-radius) * 2);
+}
+
+.hub-juice .hub-juice-order__group {
+    padding: 0;
+    border: none;
+    border-radius: 0;
+}
+
+.hub-juice .hub-juice-order__group + .hub-juice-order__group {
+    padding-top: 24px;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.hub-juice-order__group .sf__legend {
+    float: left;
+    width: 100%;
+    padding: 0;
+}
+
+.hub-juice-flavors .sp-radio-box-card {
+    width: 96px;
+    height: 100px;
+    padding: 8px 4px;
+}
+
+.hub-juice-flavors .sp-radio-box-card__example {
+    width: 56px;
+    height: 56px;
+    color: #192a3e;
+}
+
+.hub-juice-flavors .hub-juice-mark {
+    width: 52px;
+    height: 52px;
+}
+
+.hub-juice-summary {
+    --juice-glow: #d9ccff;
+    border-radius: calc(var(--ui-radius) * 2);
+}
+
+.hub-juice-summary__title {
+    font-family: var(--wf2);
+    font-weight: bold;
+    font-size: var(--size-heading-xs);
+}
+
+.hub-juice-summary__item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hub-juice-summary__list {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px 12px;
+    margin: 0;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hub-juice-summary__list dt {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.hub-juice-summary__list dd {
+    margin: 0;
+    text-align: right;
+}
+
+.hub-juice-summary__total {
+    font-family: var(--wf2);
+    font-weight: bold;
+    font-size: var(--size-heading-xs);
+    color: #ffd36b;
+}
+
+.hub-juice-summary__action {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .hub-juice-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hub-juice {
+        padding: var(--gap);
+    }
+
+    .hub-juice-login {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 0;
+    }
+
+    .hub-juice-orbit {
+        min-height: 150px;
+    }
+
+    .hub-juice-orbit::before {
+        width: 140px;
+        height: 140px;
+    }
+
+    .hub-juice-orbit__box {
+        width: 130px;
+        height: 130px;
+    }
+
+    .hub-juice-login__body {
+        padding: 24px var(--gap);
+    }
+
+    .hub-juice-order {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hub-juice-order__main {
+        padding: var(--gap);
+    }
+}
+/* /Space Juice form examples */
 
 #ui-catalog,
 #ui-recipes,

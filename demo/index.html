@@ -1098,9 +1098,69 @@
                                 <label for="sf-color" class="sf__label">color</label>
                                 <input type="color" id="sf-color" class="sf__input" value="#003cff">
                             </div>
+                        </div>
+                        <div>
+                            File
+                            <span class="hub__code">.sp-file</span>
+                            <span class="hub__code">.sp-file--error</span>
+                        </div>
+                        <div class="hub-example">
                             <div class="sf__line">
                                 <label for="sf-file" class="sf__label">file</label>
-                                <input type="file" id="sf-file" class="sf__input">
+                                <div class="sp-file">
+                                    <input type="file" id="sf-file" class="sp-file__input">
+                                    <span class="sp-file__body" aria-hidden="true">
+                                        <span class="sp-file__button">Choose file</span>
+                                        <span class="sp-file__name">No file chosen</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-file-multiple" class="sf__label">multiple</label>
+                                <div class="sp-file">
+                                    <input type="file" id="sf-file-multiple" class="sp-file__input" multiple>
+                                    <span class="sp-file__body" aria-hidden="true">
+                                        <span class="sp-file__button">Choose files</span>
+                                        <span class="sp-file__name">No files chosen</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-file-error" class="sf__label">error</label>
+                                <div class="sp-file sp-file--error">
+                                    <input type="file" id="sf-file-error" class="sp-file__input" aria-invalid="true">
+                                    <span class="sp-file__body" aria-hidden="true">
+                                        <span class="sp-file__button">Choose file</span>
+                                        <span class="sp-file__name">No file chosen</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="sf__line">
+                                <label for="sf-file-disabled" class="sf__label">disabled</label>
+                                <div class="sp-file">
+                                    <input type="file" id="sf-file-disabled" class="sp-file__input" disabled>
+                                    <span class="sp-file__body" aria-hidden="true">
+                                        <span class="sp-file__button">Choose file</span>
+                                        <span class="sp-file__name">No file chosen</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            File drop zone
+                            <span class="hub__code">.sp-file .sp-file--drop</span>
+                        </div>
+                        <div class="hub-example">
+                            <div class="sf__line">
+                                <label for="sf-file-drop" class="sf__label">drag and drop</label>
+                                <div class="sp-file sp-file--drop">
+                                    <input type="file" id="sf-file-drop" class="sp-file__input" accept="image/*,.pdf" multiple>
+                                    <span class="sp-file__body" aria-hidden="true">
+                                        <svg class="sp-file__icon"><use href="../img/sp5sprite.svg#file-plus"></use></svg>
+                                        <span class="sp-file__button">Choose files</span>
+                                        <span class="sp-file__name">or drop images and PDF files here</span>
+                                    </span>
+                                </div>
                             </div>
                         </div>
                         <div>
@@ -1386,191 +1446,352 @@
 
                 <div class="hub-form-demo" id="forms-examples">
                     <h2>Examples</h2>
-                    <div class="hub-sample-grid">
-                        <div class="hub-sample">
-                            <h3>Sign in</h3>
-                            <form class="sf sf__form" action="#" onsubmit="event.preventDefault()">
+                    <p class="hub-lead">Complete forms for Space Juice, an imaginary interstellar juice company.</p>
+                    <div class="hub-sample-grid hub-juice-grid">
+                        <div class="hub-sample hub-sample--wide hub-juice hub-juice-login">
+                            <div class="hub-juice-space">
+                                <div class="hub-juice-brand">
+                                    <span class="hub-juice-mark" aria-hidden="true"></span>
+                                    Space Juice
+                                </div>
+                                <div class="hub-juice-orbit" aria-hidden="true">
+                                    <span class="hub-juice-mark hub-juice-orbit__box"></span>
+                                </div>
+                                <p class="hub-juice-space__tagline">Freshly pressed on the far side of the Moon.</p>
+                            </div>
+                            <div class="hub-juice-login__body">
+                                <div class="hub-juice-head">
+                                    <div>
+                                        <div class="hub-juice-kicker">Sign in</div>
+                                        <h3>Welcome back, pilot</h3>
+                                    </div>
+                                </div>
+                                <form class="sf sf__form" action="#" data-juice-form>
+                                    <label class="sf__label sf__label--col">
+                                        Crew email
+                                        <input type="email" class="sf__input fw" placeholder="pilot@spacejuice.orbit" autocomplete="off">
+                                    </label>
+                                    <label class="sf__label sf__label--col">
+                                        Launch code
+                                        <input type="password" class="sf__input fw" placeholder="Password" autocomplete="off">
+                                    </label>
+                                    <div class="hub-juice-row">
+                                        <label class="sf__label">
+                                            <input type="checkbox" checked>
+                                            Remember this ship
+                                        </label>
+                                        <a href="#forms-examples" class="fsn">Forgot code?</a>
+                                    </div>
+                                    <div class="sf__footer">
+                                        <button class="btn fw" type="submit">
+                                            <svg><use href="../img/sp5sprite.svg#log-in"></use></svg>
+                                            Board the station
+                                        </button>
+                                    </div>
+                                    <div class="hub-juice-status" role="status" hidden>Docking confirmed. Your juice is chilling.</div>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="hub-sample hub-juice">
+                            <div class="hub-juice-head">
+                                <span class="hub-juice-badge" aria-hidden="true"><span class="hub-juice-mark"></span></span>
+                                <div>
+                                    <div class="hub-juice-kicker">Create account</div>
+                                    <h3>Join the crew</h3>
+                                </div>
+                            </div>
+                            <form class="sf sf__form" action="#" data-juice-form novalidate>
                                 <label class="sf__label sf__label--col">
-                                    Email
-                                    <input type="email" class="sf__input fw" placeholder="my@mail.com" required>
+                                    Callsign
+                                    <input type="text" class="sf__input fw" placeholder="Captain Comet">
                                 </label>
                                 <label class="sf__label sf__label--col">
-                                    Password
-                                    <input type="password" class="sf__input fw" required>
+                                    Home planet
+                                    <select class="sf__select fw">
+                                        <option>Earth</option>
+                                        <option>Mars</option>
+                                        <option>Europa</option>
+                                        <option>Titan</option>
+                                    </select>
+                                </label>
+                                <label class="sf__label sf__label--col">
+                                    Crew email
+                                    <input type="email" class="sf__input fw sf__input--error" value="comet@orbit" aria-invalid="true" aria-describedby="juice-email-error">
+                                    <span class="hub-juice-error" id="juice-email-error">This signal cannot be routed. Check the address.</span>
+                                </label>
+                                <label class="sf__label sf__label--col">
+                                    Launch code
+                                    <input type="password" class="sf__input fw" placeholder="At least 8 characters" autocomplete="off">
                                 </label>
                                 <label class="sf__label">
                                     <input type="checkbox">
-                                    Remember me
-                                </label>
-                                <div class="sf__footer">
-                                    <button class="btn fw" type="submit">Sign in</button>
-                                </div>
-                                <a href="#forms-examples">Forgot password</a>
-                            </form>
-                        </div>
-                        <div class="hub-sample">
-                            <h3>Create account</h3>
-                            <form class="sf sf__form" action="#" onsubmit="event.preventDefault()">
-                                <label class="sf__label sf__label--col">
-                                    Name
-                                    <input type="text" class="sf__input fw" placeholder="Name">
-                                </label>
-                                <label class="sf__label sf__label--col">
-                                    Email
-                                    <input type="email" class="sf__input fw sf__input--error" value="not-an-email">
-                                </label>
-                                <label class="sf__label sf__label--col">
-                                    Password
-                                    <input type="password" class="sf__input fw">
-                                </label>
-                                <label class="sf__label sf__label--col">
-                                    Confirm password
-                                    <input type="password" class="sf__input fw">
-                                </label>
-                                <label class="sf__label">
-                                    <input type="checkbox" required>
-                                    I agree to the terms
+                                    I accept the zero-gravity terms
                                 </label>
                                 <div class="sf__footer">
                                     <button class="btn fw" type="submit">Create account</button>
                                 </div>
+                                <div class="hub-juice-status" role="status" hidden>Crew badge issued. Welcome aboard.</div>
                             </form>
                         </div>
-                        <div class="hub-sample hub-sample--wide">
-                            <h3>Profile</h3>
-                            <form class="sf sf__form" action="#" onsubmit="event.preventDefault()">
+
+                        <div class="hub-sample hub-juice">
+                            <div class="hub-juice-head">
+                                <span class="hub-juice-badge" aria-hidden="true"><span class="hub-juice-mark"></span></span>
+                                <div>
+                                    <div class="hub-juice-kicker">Custom blend</div>
+                                    <h3>Mix your own</h3>
+                                </div>
+                            </div>
+                            <form class="sf sf__form" action="#" id="juice-mixer" data-juice-form>
+                                <div class="hub-juice-preview">
+                                    <span class="hub-juice-preview__art" aria-hidden="true"><span class="hub-juice-mark"></span></span>
+                                    <div>
+                                        <div class="hub-juice-preview__title" data-juice-blend>Nebula blend</div>
+                                        <div class="fsn" data-juice-fizz>Fizz level 60%</div>
+                                    </div>
+                                </div>
+                                <div class="hub-juice-field">
+                                    <span id="juice-base-label">Base</span>
+                                    <div class="sp-radio-toggle" role="radiogroup" aria-labelledby="juice-base-label">
+                                        <label class="sp-radio-toggle__label">
+                                            <input type="radio" name="juice-base" value="Nebula" checked>
+                                            <span class="sp-radio-toggle__text">Nebula</span>
+                                        </label>
+                                        <label class="sp-radio-toggle__label">
+                                            <input type="radio" name="juice-base" value="Solar">
+                                            <span class="sp-radio-toggle__text">Solar</span>
+                                        </label>
+                                        <label class="sp-radio-toggle__label">
+                                            <input type="radio" name="juice-base" value="Lunar">
+                                            <span class="sp-radio-toggle__text">Lunar</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <label class="sf__label sf__label--col">
+                                    Cosmic fizz
+                                    <input type="range" class="sf__input fw" name="juice-fizz" min="0" max="100" value="60">
+                                </label>
+                                <label class="sf__label sf__label--col">
+                                    Glow color
+                                    <input type="color" class="sf__input fw" name="juice-glow" value="#885af8">
+                                </label>
+                                <div class="hub-juice-row">
+                                    <label class="sf__label">
+                                        <input type="checkbox" checked>
+                                        Stardust
+                                    </label>
+                                    <label class="sf__label">
+                                        <input type="checkbox">
+                                        Comet ice
+                                    </label>
+                                </div>
+                                <div class="sf__footer">
+                                    <button class="btn btn--sec fw" type="submit">Brew blend</button>
+                                </div>
+                                <div class="hub-juice-status" role="status" hidden>Blend is brewing in the lab.</div>
+                            </form>
+                        </div>
+
+                        <div class="hub-sample hub-sample--wide hub-juice">
+                            <div class="hub-juice-head">
+                                <span class="hub-juice-badge" aria-hidden="true"><span class="hub-juice-mark"></span></span>
+                                <div>
+                                    <div class="hub-juice-kicker">Edit product</div>
+                                    <h3>Edit flavor</h3>
+                                </div>
+                            </div>
+                            <form class="sf sf__form" action="#" data-juice-form>
                                 <div class="hub-form-split">
                                     <fieldset class="sf__fieldset">
-                                        <legend class="sf__legend">Account</legend>
+                                        <legend class="sf__legend">Flavor</legend>
                                         <label class="sf__label sf__label--col">
-                                            Display name
-                                            <input type="text" class="sf__input fw" value="Alex Rivera">
+                                            Name
+                                            <input type="text" class="sf__input fw" value="Nebula Pear">
                                         </label>
+                                        <div class="hub-juice-pair">
+                                            <label class="sf__label sf__label--col">
+                                                Price, credits
+                                                <input type="number" class="sf__input fw" value="12" min="0">
+                                            </label>
+                                            <label class="sf__label sf__label--col">
+                                                Origin
+                                                <select class="sf__select fw">
+                                                    <option>Orion Belt</option>
+                                                    <option>Kepler-22b</option>
+                                                    <option>Saturn Rings</option>
+                                                </select>
+                                            </label>
+                                        </div>
                                         <label class="sf__label sf__label--col">
-                                            Website
-                                            <input type="url" class="sf__input fw" placeholder="https://example.com">
+                                            Tasting notes
+                                            <textarea class="sf__textarea" rows="3">Ripe pear with a sparkling nebula finish and a hint of starlight.</textarea>
                                         </label>
-                                        <label class="sf__label sf__label--col">
-                                            Avatar
-                                            <input type="file" class="sf__input fw">
-                                        </label>
+                                        <div class="hub-juice-field">
+                                            <span>Ingredients</span>
+                                            <div class="sp-chips-pan">
+                                                <button class="sp-chip" type="button" aria-label="Remove Pear">Pear <svg aria-hidden="true"><use href="../img/sp5sprite.svg#x"></use></svg></button>
+                                                <button class="sp-chip" type="button" aria-label="Remove Stardust">Stardust <svg aria-hidden="true"><use href="../img/sp5sprite.svg#x"></use></svg></button>
+                                                <button class="sp-chip" type="button" aria-label="Remove Moon mint">Moon mint <svg aria-hidden="true"><use href="../img/sp5sprite.svg#x"></use></svg></button>
+                                            </div>
+                                        </div>
                                     </fieldset>
                                     <fieldset class="sf__fieldset">
-                                        <legend class="sf__legend">Contacts</legend>
-                                        <label class="sf__label sf__label--col">
-                                            Phone
-                                            <input type="tel" class="sf__input fw" placeholder="Phone number">
-                                        </label>
-                                        <label class="sf__label sf__label--col">
-                                            Bio
-                                            <textarea class="sf__textarea" placeholder="A short bio"></textarea>
-                                        </label>
+                                        <legend class="sf__legend">Launch</legend>
+                                        <div class="hub-juice-pair">
+                                            <label class="sf__label sf__label--col">
+                                                Release date
+                                                <input type="date" class="sf__input fw" value="2027-04-12">
+                                            </label>
+                                            <label class="sf__label sf__label--col">
+                                                Batch code
+                                                <input type="text" class="sf__input fw" value="SJ-0427" readonly>
+                                            </label>
+                                        </div>
+                                        <div class="hub-juice-field">
+                                            <label for="juice-artwork" class="sf__label">Label artwork</label>
+                                            <div class="sp-file sp-file--drop">
+                                                <input type="file" id="juice-artwork" class="sp-file__input" accept="image/*">
+                                                <span class="sp-file__body" aria-hidden="true">
+                                                    <svg class="sp-file__icon"><use href="../img/sp5sprite.svg#file-plus"></use></svg>
+                                                    <span class="sp-file__button">Choose image</span>
+                                                    <span class="sp-file__name">or drop it here</span>
+                                                </span>
+                                            </div>
+                                        </div>
                                         <label class="sf__label">
                                             <input type="checkbox" class="sp-switch" checked>
-                                            Email notifications
+                                            Available in the shop
                                         </label>
                                     </fieldset>
                                 </div>
                                 <div class="sf__footer btn-pan btn-pan--right btn-pan--thin">
-                                    <button class="btn btn--outline" type="button">Cancel</button>
-                                    <button class="btn" type="submit">Save profile</button>
+                                    <button class="btn btn--outline" type="reset">Cancel</button>
+                                    <button class="btn" type="submit">
+                                        <svg><use href="../img/sp5sprite.svg#save"></use></svg>
+                                        Save flavor
+                                    </button>
                                 </div>
+                                <div class="hub-juice-status" role="status" hidden>Flavor saved to the galactic menu.</div>
                             </form>
                         </div>
-                        <div class="hub-sample hub-sample--wide">
-                            <h3>Catalog filter</h3>
-                            <form class="hub-demo-filter" action="#" onsubmit="event.preventDefault()">
-                                <label class="sf__label sf__label--col">
-                                    Search
-                                    <input type="search" class="sf__input" placeholder="Product name">
-                                </label>
-                                <label class="sf__label sf__label--col">
-                                    Category
-                                    <select class="sf__select">
-                                        <option>All</option>
-                                        <option>Tools</option>
-                                        <option>Parts</option>
-                                    </select>
-                                </label>
-                                <label class="sf__label sf__label--col">
-                                    Max price
-                                    <input type="number" class="sf__input sf__input--s" value="40">
-                                </label>
-                                <label class="sf__label">
-                                    <input type="checkbox" checked>
-                                    In stock
-                                </label>
-                                <button class="btn" type="submit">Apply</button>
-                                <button class="btn btn--outline" type="reset">
-                                    <svg><use href="../img/sp5sprite.svg#rotate-ccw"></use></svg>
-                                    Reset
-                                </button>
-                            </form>
-                        </div>
-                        <div class="hub-sample hub-sample--wide">
-                            <h3>Checkout</h3>
-                            <form class="sf sf__form" action="#" onsubmit="event.preventDefault()">
-                                <div class="hub-form-split">
-                                    <fieldset class="sf__fieldset">
-                                        <legend class="sf__legend">Shipping address</legend>
-                                        <label class="sf__label sf__label--col">
-                                            Street
-                                            <input type="text" class="sf__input fw" placeholder="Street">
-                                        </label>
-                                        <label class="sf__label sf__label--col">
-                                            City
-                                            <input type="text" class="sf__input fw" placeholder="City">
-                                        </label>
-                                        <label class="sf__label sf__label--col">
-                                            Country
-                                            <select class="sf__select fw">
-                                                <option>Armenia</option>
-                                                <option>Georgia</option>
-                                                <option>Other</option>
-                                            </select>
-                                        </label>
-                                        <label class="sf__label sf__label--col">
-                                            Postal code
-                                            <input type="text" class="sf__input sf__input--s" placeholder="0000">
-                                        </label>
-                                    </fieldset>
-                                    <fieldset class="sf__fieldset">
-                                        <legend class="sf__legend">Delivery</legend>
-                                        <div class="sp-radio-group">
-                                            <label class="sp-radio-group__item">
-                                                <input type="radio" name="checkout-delivery" class="sp-radio-group-item__radio" checked>
-                                                <span class="sp-radio-group-item__text">Courier</span>
-                                            </label>
-                                            <label class="sp-radio-group__item">
-                                                <input type="radio" name="checkout-delivery" class="sp-radio-group-item__radio">
-                                                <span class="sp-radio-group-item__text">Pickup</span>
-                                            </label>
-                                            <label class="sp-radio-group__item">
-                                                <input type="radio" name="checkout-delivery" class="sp-radio-group-item__radio">
-                                                <span class="sp-radio-group-item__text">Post</span>
-                                            </label>
-                                        </div>
-                                        <p>Payment</p>
-                                        <div class="sp-radio-box-wrapper">
-                                            <label class="sp-radio-box__label">
-                                                <input class="sp-radio-box__input" type="radio" name="checkout-pay" checked>
-                                                <div class="sp-radio-box-card">
-                                                    <div class="sp-radio-box-card__example" style="background-color:#0aaeb3;"></div>
-                                                    <div class="sp-radio-box__text">Card</div>
-                                                </div>
-                                            </label>
-                                            <label class="sp-radio-box__label">
-                                                <input class="sp-radio-box__input" type="radio" name="checkout-pay">
-                                                <div class="sp-radio-box-card">
-                                                    <div class="sp-radio-box-card__example" style="background-color:#ce0a4f;"></div>
-                                                    <div class="sp-radio-box__text">Cash</div>
-                                                </div>
-                                            </label>
-                                        </div>
-                                    </fieldset>
+
+                        <div class="hub-sample hub-sample--wide hub-juice">
+                            <div class="hub-juice-head">
+                                <span class="hub-juice-badge" aria-hidden="true"><span class="hub-juice-mark"></span></span>
+                                <div>
+                                    <div class="hub-juice-kicker">Checkout</div>
+                                    <h3>Order a shipment</h3>
                                 </div>
-                                <div class="sf__footer btn-pan btn-pan--right btn-pan--thin">
-                                    <button class="btn" type="submit">Place order</button>
+                            </div>
+                            <form class="sf sf__form" action="#" id="juice-order" data-juice-form>
+                                <div class="hub-juice-order">
+                                    <div class="hub-juice-order__main">
+                                        <fieldset class="sf__fieldset hub-juice-order__group">
+                                            <legend class="sf__legend">Cargo</legend>
+                                            <div class="sp-radio-box-wrapper hub-juice-flavors" role="radiogroup" aria-label="Flavor">
+                                                <label class="sp-radio-box__label">
+                                                    <input class="sp-radio-box__input" type="radio" name="juice-flavor" value="Nebula Pear" data-price="12" data-color="#d9ccff" checked>
+                                                    <div class="sp-radio-box-card">
+                                                        <div class="sp-radio-box-card__example" style="background-color:#d9ccff;"><span class="hub-juice-mark" aria-hidden="true"></span></div>
+                                                        <div class="sp-radio-box__text">Nebula Pear</div>
+                                                    </div>
+                                                </label>
+                                                <label class="sp-radio-box__label">
+                                                    <input class="sp-radio-box__input" type="radio" name="juice-flavor" value="Solar Mango" data-price="10" data-color="#ffe08a">
+                                                    <div class="sp-radio-box-card">
+                                                        <div class="sp-radio-box-card__example" style="background-color:#ffe08a;"><span class="hub-juice-mark" aria-hidden="true"></span></div>
+                                                        <div class="sp-radio-box__text">Solar Mango</div>
+                                                    </div>
+                                                </label>
+                                                <label class="sp-radio-box__label">
+                                                    <input class="sp-radio-box__input" type="radio" name="juice-flavor" value="Lunar Mint" data-price="9" data-color="#bff0d4">
+                                                    <div class="sp-radio-box-card">
+                                                        <div class="sp-radio-box-card__example" style="background-color:#bff0d4;"><span class="hub-juice-mark" aria-hidden="true"></span></div>
+                                                        <div class="sp-radio-box__text">Lunar Mint</div>
+                                                    </div>
+                                                </label>
+                                                <label class="sp-radio-box__label">
+                                                    <input class="sp-radio-box__input" type="radio" name="juice-flavor" value="Mars Berry" data-price="14" data-color="#ffc7c2">
+                                                    <div class="sp-radio-box-card">
+                                                        <div class="sp-radio-box-card__example" style="background-color:#ffc7c2;"><span class="hub-juice-mark" aria-hidden="true"></span></div>
+                                                        <div class="sp-radio-box__text">Mars Berry</div>
+                                                    </div>
+                                                </label>
+                                            </div>
+                                            <div class="hub-juice-pair">
+                                                <label class="sf__label sf__label--col">
+                                                    Crates
+                                                    <input type="number" class="sf__input fw" name="juice-qty" value="3" min="1" max="99">
+                                                </label>
+                                                <label class="sf__label sf__label--col">
+                                                    Destination
+                                                    <select class="sf__select fw" name="juice-dest">
+                                                        <option>Luna Station</option>
+                                                        <option>Olympus Mons</option>
+                                                        <option>Europa Dock</option>
+                                                        <option>Titan Harbor</option>
+                                                    </select>
+                                                </label>
+                                            </div>
+                                        </fieldset>
+                                        <fieldset class="sf__fieldset hub-juice-order__group">
+                                            <legend class="sf__legend">Delivery</legend>
+                                            <div class="sp-radio-group" role="radiogroup" aria-label="Delivery speed">
+                                                <label class="sp-radio-group__item">
+                                                    <input type="radio" name="juice-speed" value="Freighter" data-price="5" class="sp-radio-group-item__radio" checked>
+                                                    <span class="sp-radio-group-item__text">Freighter</span>
+                                                </label>
+                                                <label class="sp-radio-group__item">
+                                                    <input type="radio" name="juice-speed" value="Shuttle" data-price="15" class="sp-radio-group-item__radio">
+                                                    <span class="sp-radio-group-item__text">Shuttle</span>
+                                                </label>
+                                                <label class="sp-radio-group__item">
+                                                    <input type="radio" name="juice-speed" value="Warp" data-price="40" class="sp-radio-group-item__radio">
+                                                    <span class="sp-radio-group-item__text">Warp</span>
+                                                </label>
+                                            </div>
+                                            <div class="hub-juice-pair">
+                                                <label class="sf__label sf__label--col">
+                                                    Docking date
+                                                    <input type="date" class="sf__input fw" value="2027-01-15">
+                                                </label>
+                                                <label class="sf__label sf__label--col">
+                                                    Docking time
+                                                    <input type="time" class="sf__input fw" value="09:30">
+                                                </label>
+                                            </div>
+                                            <label class="sf__label sf__label--col">
+                                                Note for the courier
+                                                <input type="text" class="sf__input fw" placeholder="Leave it by airlock 7">
+                                            </label>
+                                        </fieldset>
+                                    </div>
+                                    <aside class="hub-juice-space hub-juice-summary">
+                                        <div class="hub-juice-summary__title">Order summary</div>
+                                        <div class="hub-juice-summary__item">
+                                            <span class="hub-juice-preview__art" data-juice-art aria-hidden="true"><span class="hub-juice-mark"></span></span>
+                                            <div>
+                                                <div data-juice-out="flavor">Nebula Pear</div>
+                                                <div class="fsn" data-juice-out="qty">3 crates</div>
+                                            </div>
+                                        </div>
+                                        <dl class="hub-juice-summary__list">
+                                            <dt>Destination</dt>
+                                            <dd data-juice-out="dest">Luna Station</dd>
+                                            <dt data-juice-out="speed">Freighter</dt>
+                                            <dd data-juice-out="shipping">5 cr</dd>
+                                            <dt>Total</dt>
+                                            <dd class="hub-juice-summary__total" data-juice-out="total">41 cr</dd>
+                                        </dl>
+                                        <div class="hub-juice-summary__action">
+                                            <div class="hub-juice-status" role="status" hidden>Order launched. Track it from the bridge.</div>
+                                            <button class="btn btn--sec fw" type="submit">
+                                                <svg><use href="../img/sp5sprite.svg#send"></use></svg>
+                                                Launch order
+                                            </button>
+                                        </div>
+                                    </aside>
                                 </div>
                             </form>
                         </div>
@@ -2985,6 +3206,68 @@
                 });
             });
         });
+    })();
+
+    (function () {
+        document.querySelectorAll('[data-juice-form]').forEach(function (form) {
+            var status = form.querySelector('.hub-juice-status');
+            var chips = form.querySelectorAll('.sp-chip');
+            chips.forEach(function (chip) {
+                chip.addEventListener('click', function () {
+                    chip.hidden = true;
+                });
+            });
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                status.hidden = false;
+            });
+            form.addEventListener('reset', function () {
+                status.hidden = true;
+                chips.forEach(function (chip) {
+                    chip.hidden = false;
+                });
+            });
+        });
+
+        var mixer = document.getElementById('juice-mixer');
+        if (mixer) {
+            var glow = mixer.elements['juice-glow'];
+            var fizz = mixer.elements['juice-fizz'];
+            var art = mixer.querySelector('.hub-juice-preview__art');
+            var updateMixer = function () {
+                mixer.querySelector('[data-juice-blend]').textContent = mixer.elements['juice-base'].value + ' blend';
+                mixer.querySelector('[data-juice-fizz]').textContent = 'Fizz level ' + fizz.value + '%';
+                mixer.style.setProperty('--juice-glow', glow.value);
+                var hex = glow.value.slice(1);
+                var light = (parseInt(hex.slice(0, 2), 16) * 299 + parseInt(hex.slice(2, 4), 16) * 587 + parseInt(hex.slice(4, 6), 16) * 114) / 1000;
+                art.style.color = light < 140 ? '#fff' : '#192a3e';
+            };
+            mixer.addEventListener('input', updateMixer);
+            updateMixer();
+        }
+
+        var order = document.getElementById('juice-order');
+        if (order) {
+            var out = function (key, value) {
+                order.querySelector('[data-juice-out="' + key + '"]').textContent = value;
+            };
+            var updateOrder = function () {
+                var flavor = order.querySelector('[name="juice-flavor"]:checked');
+                var speed = order.querySelector('[name="juice-speed"]:checked');
+                var qty = Math.min(99, Math.max(1, parseInt(order.elements['juice-qty'].value, 10) || 1));
+                var shipping = Number(speed.dataset.price);
+                out('flavor', flavor.value);
+                out('qty', qty + (qty === 1 ? ' crate' : ' crates'));
+                out('dest', order.elements['juice-dest'].value);
+                out('speed', speed.value);
+                out('shipping', shipping + ' cr');
+                out('total', (Number(flavor.dataset.price) * qty + shipping) + ' cr');
+                order.querySelector('[data-juice-art]').style.setProperty('--juice-glow', flavor.dataset.color);
+            };
+            order.addEventListener('input', updateOrder);
+            order.addEventListener('change', updateOrder);
+            updateOrder();
+        }
     })();
 </script>
 

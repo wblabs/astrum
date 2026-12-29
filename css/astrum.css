@@ -1082,6 +1082,274 @@ button:focus-visible, .btn:focus-visible, a.btn:focus-visible, .sf__input:focus-
     color: var(--color-red);
 }
 
+/* SP File */
+.sp-file {
+    position: relative;
+    display: block;
+    width: 320px;
+    max-width: 100%;
+    height: var(--ui-size);
+}
+
+.sp-file.fw {
+    width: 100%;
+}
+
+.sf__label + .sp-file {
+    margin-top: calc(var(--gf) / 2);
+}
+
+.sp-file__input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    opacity: 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sp-file__input::-webkit-file-upload-button {
+    cursor: pointer;
+}
+
+.sp-file__input::file-selector-button {
+    cursor: pointer;
+}
+
+.sp-file__body {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border: var(--ui-input-border);
+    border-radius: var(--ui-radius);
+    background: var(--ui-input-bg);
+    color: var(--ui-color-text);
+    font-size: 14px;
+    line-height: 1;
+    transition: var(--ui-trans);
+}
+
+.sp-file__button {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    height: 100%;
+    padding: 0 12px;
+    background: var(--color-btn-sec);
+    color: var(--color-btn-sec-text);
+    white-space: nowrap;
+    transition: var(--ui-trans);
+}
+
+.sp-file__name {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 1.4;
+    color: var(--ui-color-placeholder);
+}
+
+.sp-file--filled .sp-file__name {
+    color: var(--ui-color-text);
+}
+
+.sp-file__input:hover + .sp-file__body {
+    border: var(--ui-input-border-hover);
+}
+
+.sp-file__input:hover + .sp-file__body .sp-file__button {
+    background: var(--color-btn-sec-hover);
+    color: var(--color-btn-sec-text-hover);
+}
+
+.sp-file__input:focus + .sp-file__body {
+    box-shadow: var(--ui-shadow-focus);
+}
+
+.sp-file__input:focus:not(:focus-visible) + .sp-file__body {
+    box-shadow: none;
+}
+
+.sp-file--error .sp-file__input + .sp-file__body,
+.sp-file--error .sp-file__input:focus + .sp-file__body {
+    box-shadow: var(--ui-shadow-error);
+}
+
+.sp-file__input:disabled,
+.sp-file__input:disabled::-webkit-file-upload-button,
+.sp-file__input:disabled::file-selector-button {
+    cursor: default;
+}
+
+.sp-file__input:disabled + .sp-file__body,
+.sp-file__input:disabled:hover + .sp-file__body {
+    border: var(--ui-input-border);
+    background: var(--ui-input-bg-disabled);
+}
+
+.sp-file__input:disabled + .sp-file__body .sp-file__button,
+.sp-file__input:disabled:hover + .sp-file__body .sp-file__button {
+    background: var(--ui-bg-200);
+    color: var(--ui-color-text-disabled);
+}
+
+.sp-file__input:disabled + .sp-file__body .sp-file__name {
+    color: var(--ui-color-text-disabled);
+}
+
+/* SP File drop zone */
+.sp-file--drop {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    height: auto;
+}
+
+.sp-file--drop .sp-file__input {
+    position: relative;
+    grid-row: 1;
+    grid-column: 1;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.sp-file--drop .sp-file__input + .sp-file__body {
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.sp-file--drop .sp-file__body {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    min-height: 140px;
+    padding: 24px 16px;
+    border-radius: calc(var(--ui-radius) * 2);
+    text-align: center;
+}
+
+.sp-file--drop .sp-file__input + .sp-file__body,
+.sp-file--drop .sp-file__input:hover + .sp-file__body,
+.sp-file--drop .sp-file__input:disabled + .sp-file__body,
+.sp-file--drop .sp-file__input:disabled:hover + .sp-file__body {
+    border-style: dashed;
+}
+
+.sp-file--drop .sp-file__icon {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 12px;
+    fill: none;
+    stroke: var(--color-icon-grey);
+}
+
+.sp-file--drop .sp-file__button {
+    height: var(--ui-size);
+    padding: 0 16px;
+    border-radius: var(--ui-radius);
+}
+
+.sp-file--drop .sp-file__name {
+    flex: 0 1 auto;
+    max-width: 100%;
+    margin-top: var(--gf);
+    padding: 0;
+}
+
+.sp-file--drag .sp-file__input + .sp-file__body,
+.sp-file--drag .sp-file__input:hover + .sp-file__body {
+    border-color: var(--ui-color-border-active);
+    background: var(--ui-input-bg-active);
+}
+
+.sp-file--drag .sp-file__icon {
+    stroke: var(--ui-color-text-active);
+}
+
+.sp-file--drag .sp-file__input + .sp-file__body .sp-file__button,
+.sp-file--drag .sp-file__input:hover + .sp-file__body .sp-file__button {
+    background: var(--color-btn);
+    color: var(--color-btn-text);
+}
+
+.sp-file--drop .sp-file__input:disabled + .sp-file__body .sp-file__icon {
+    stroke: var(--ui-color-text-disabled);
+}
+
+.sp-file--drop.sp-file--filled .sp-file__name {
+    display: none;
+}
+
+.sp-file__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sp-file__item {
+    display: flex;
+    align-items: center;
+    margin-top: var(--gf);
+    padding: 4px 4px 4px 12px;
+    border-radius: var(--ui-radius);
+    background: var(--ui-bg-100);
+    color: var(--ui-color-text);
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.sp-file__item-name {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.sp-file__remove {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    margin-left: var(--gf);
+    padding: 0;
+    border: none;
+    border-radius: var(--ui-radius);
+    background: transparent;
+    color: var(--ui-color-text-grey);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    transition: var(--ui-trans);
+}
+
+.sp-file__remove:hover {
+    background: var(--thover);
+    color: var(--ui-color-text);
+}
+
+.sp-file__error {
+    margin-top: var(--gf);
+    color: var(--color-red);
+    font-size: var(--size-text-note);
+    line-height: 1.4;
+}
+
+.sp-file__error:empty {
+    margin-top: 0;
+}
+/* /SP File */
+
 /* SP Checkbox and Radio */
 
 @supports (-webkit-appearance: none) or (-moz-appearance: none) {
